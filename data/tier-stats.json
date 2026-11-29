@@ -72,10 +72,9 @@
   },
   "wacr_repo_spread": {
     "html_scrape:rbi_mmo_daily_v1": {
-      "attempts": 475,
-      "successes": 395,
+      "attempts": 476,
+      "successes": 396,
       "recent": [
-        0,
         1,
         1,
         1,
@@ -93,6 +92,7 @@
         0,
         0,
         0,
+        1,
         1,
         1,
         1,
@@ -108,7 +108,7 @@
       ],
       "last_failure_at": "2026-11-25T22:41:45.477Z",
       "success_rate": 0.832,
-      "last_success_at": "2026-11-28T21:53:59.346Z"
+      "last_success_at": "2026-11-29T15:49:02.064Z"
     },
     "llm:google_news_llm_v1": {
       "attempts": 58,
@@ -152,8 +152,8 @@
   },
   "air_pax": {
     "press_release:dgca_v1": {
-      "attempts": 279,
-      "successes": 267,
+      "attempts": 280,
+      "successes": 268,
       "recent": [
         1,
         1,
@@ -186,7 +186,7 @@
         1,
         1
       ],
-      "last_success_at": "2026-11-28T21:55:08.952Z",
+      "last_success_at": "2026-11-29T15:50:08.386Z",
       "success_rate": 0.957,
       "last_failure_at": "2026-08-09T09:52:58.903Z"
     },
@@ -245,11 +245,10 @@
       "success_rate": 1
     },
     "xlsx:npci_rps_v1": {
-      "attempts": 224,
-      "successes": 135,
+      "attempts": 225,
+      "successes": 136,
       "recent": [
         0,
-        0,
         1,
         1,
         0,
@@ -277,10 +276,11 @@
         0,
         1,
         1,
-        0
+        0,
+        1
       ],
-      "last_success_at": "2026-11-28T17:37:20.379Z",
-      "success_rate": 0.603,
+      "last_success_at": "2026-11-29T15:50:13.079Z",
+      "success_rate": 0.604,
       "last_failure_at": "2026-11-28T21:56:09.329Z"
     },
     "rss:google_news_rss_v1": {
@@ -377,8 +377,8 @@
       "success_rate": 0
     },
     "rss:google_news_rss_v1": {
-      "attempts": 278,
-      "successes": 277,
+      "attempts": 279,
+      "successes": 278,
       "recent": [
         1,
         1,
@@ -411,7 +411,7 @@
         1,
         1
       ],
-      "last_success_at": "2026-11-28T21:56:24.790Z",
+      "last_success_at": "2026-11-29T15:50:14.073Z",
       "success_rate": 0.996,
       "last_failure_at": "2026-09-03T13:34:57.841Z"
     },
@@ -445,10 +445,9 @@
   },
   "port_cargo": {
     "llm:google_news_llm_v1": {
-      "attempts": 148,
+      "attempts": 149,
       "successes": 2,
       "recent": [
-        0,
         0,
         0,
         0,
@@ -477,14 +476,15 @@
         0,
         0,
         0,
+        0,
         0
       ],
-      "last_failure_at": "2026-11-28T21:56:39.022Z",
-      "success_rate": 0.014,
+      "last_failure_at": "2026-11-29T15:50:49.098Z",
+      "success_rate": 0.013,
       "last_success_at": "2026-11-01T12:01:30.135Z"
     },
     "html_render:web_llm_v1": {
-      "attempts": 140,
+      "attempts": 141,
       "successes": 0,
       "recent": [
         0,
@@ -518,11 +518,11 @@
         0,
         0
       ],
-      "last_failure_at": "2026-11-28T21:57:09.998Z",
+      "last_failure_at": "2026-11-29T16:01:49.424Z",
       "success_rate": 0
     },
     "rss:publisher_rss_v1": {
-      "attempts": 186,
+      "attempts": 187,
       "successes": 39,
       "recent": [
         0,
@@ -557,13 +557,13 @@
         0
       ],
       "last_success_at": "2026-08-13T10:21:08.716Z",
-      "success_rate": 0.21,
-      "last_failure_at": "2026-11-28T21:56:42.955Z"
+      "success_rate": 0.209,
+      "last_failure_at": "2026-11-29T15:55:50.373Z"
     }
   },
   "cement_dispatches": {
     "email:email_pipeline_v1": {
-      "attempts": 26,
+      "attempts": 27,
       "successes": 0,
       "recent": [
         0,
@@ -591,13 +591,14 @@
         0,
         0,
         0,
+        0,
         0
       ],
-      "last_failure_at": "2026-11-28T21:55:27.022Z",
+      "last_failure_at": "2026-11-29T16:02:37.090Z",
       "success_rate": 0
     },
     "pdf:eaindustry_ieci_v1": {
-      "attempts": 264,
+      "attempts": 265,
       "successes": 241,
       "recent": [
         1,
@@ -610,7 +611,7 @@
         1,
         1,
         1,
-        1,
+        0,
         0,
         0,
         0,
@@ -632,11 +633,11 @@
         0
       ],
       "last_success_at": "2026-10-27T15:27:10.263Z",
-      "success_rate": 0.913,
-      "last_failure_at": "2026-11-28T21:55:10.445Z"
+      "success_rate": 0.909,
+      "last_failure_at": "2026-11-29T16:01:51.020Z"
     },
     "rss:publisher_rss_v1": {
-      "attempts": 22,
+      "attempts": 23,
       "successes": 1,
       "recent": [
         1,
@@ -660,14 +661,15 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "last_success_at": "2026-08-05T07:09:02.733Z",
-      "success_rate": 0.045,
-      "last_failure_at": "2026-11-28T21:55:18.504Z"
+      "success_rate": 0.043,
+      "last_failure_at": "2026-11-29T16:02:26.817Z"
     },
     "llm:google_news_llm_v1": {
-      "attempts": 21,
+      "attempts": 22,
       "successes": 0,
       "recent": [
         0,
@@ -690,16 +692,17 @@
         0,
         0,
         0,
+        0,
         0
       ],
-      "last_failure_at": "2026-11-28T21:55:25.164Z",
+      "last_failure_at": "2026-11-29T16:02:35.266Z",
       "success_rate": 0
     }
   },
   "india_crude_basket": {
     "press_release:ppac_v1": {
-      "attempts": 766,
-      "successes": 766,
+      "attempts": 767,
+      "successes": 767,
       "recent": [
         1,
         1,
@@ -732,7 +735,7 @@
         1,
         1
       ],
-      "last_success_at": "2026-11-29T09:44:22.046Z",
+      "last_success_at": "2026-11-29T16:04:05.042Z",
       "success_rate": 1
     }
   },
@@ -759,8 +762,8 @@
   },
   "block_deals_notional": {
     "json_api:nse_api_v1": {
-      "attempts": 428,
-      "successes": 303,
+      "attempts": 429,
+      "successes": 304,
       "recent": [
         1,
         1,
@@ -793,8 +796,8 @@
         1,
         1
       ],
-      "last_success_at": "2026-11-28T21:52:39.653Z",
-      "success_rate": 0.708,
+      "last_success_at": "2026-11-29T16:04:05.767Z",
+      "success_rate": 0.709,
       "last_failure_at": "2026-11-02T20:51:44.375Z"
     },
     "html_render:bse_v1": {
@@ -959,10 +962,9 @@
       "success_rate": 0
     },
     "html_render:playwright_render_v1": {
-      "attempts": 508,
-      "successes": 493,
+      "attempts": 509,
+      "successes": 494,
       "recent": [
-        1,
         1,
         1,
         1,
@@ -991,10 +993,11 @@
         1,
         1,
         1,
+        1,
         1
       ],
-      "last_success_at": "2026-11-28T21:53:57.091Z",
-      "success_rate": 0.97,
+      "last_success_at": "2026-11-29T16:05:20.347Z",
+      "success_rate": 0.971,
       "last_failure_at": "2026-11-27T16:59:25.838Z"
     },
     "llm:google_news_llm_v1": {
