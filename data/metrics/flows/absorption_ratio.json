@@ -14,7 +14,6 @@
   "vs_5y_avg_pct": null,
   "sparkline_12m": [
     -0.34,
-    -0.34,
     -0.37,
     -0.37,
     -0.37,
@@ -23,6 +22,7 @@
     -0.2,
     -0.2,
     -0.2,
+    1.76,
     1.76,
     1.76
   ],
@@ -44,7 +44,7 @@
     }
   ],
   "verification_state": "verified",
-  "last_verified_at": "2026-12-03T11:20:46.659Z",
+  "last_verified_at": "2026-12-03T13:42:05.131Z",
   "why_it_matters": "Ratio > 1.0 means domestic buying fully cushions foreign outflows. Currently 1.30× — DII strength is the regime-defining variable for India equities.",
   "formula": "max(dii_equity_mtd, 0) / |min(fii_equity_mtd, 0)|. Returns ∞ if FII is net buyer (display 'N/A — FII net buyer').",
   "linked_metrics": [
@@ -52,7 +52,7 @@
     "dii_mtd"
   ],
   "data_origin": "live",
-  "last_live_fetch_at": "2026-12-03T11:20:46.659Z",
+  "last_live_fetch_at": "2026-12-03T13:42:05.131Z",
   "_source_count_actual": 2,
   "_history_state": "accruing"
 }
