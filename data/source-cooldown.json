@@ -193,9 +193,10 @@
     "cooled_until": "2026-11-27T22:59:26.191Z"
   },
   "fii_equity_daily:csv_download:nse_fii_dii_v1": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_success_at": "2026-12-03T02:57:52.343Z",
-    "last_failure_at": "2026-12-03T13:42:04.569Z"
+    "last_failure_at": "2026-12-03T15:06:02.037Z",
+    "cooled_until": "2026-12-03T21:06:02.037Z"
   },
   "fii_equity_mtd:csv_download:nse_fii_dii_v1": {
     "consecutive_failures": 19,
@@ -210,9 +211,10 @@
     "cooled_until": "2026-12-03T17:20:45.961Z"
   },
   "dii_daily:csv_download:nse_fii_dii_v1": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "last_success_at": "2026-12-03T02:57:52.789Z",
-    "last_failure_at": "2026-12-03T13:42:05.105Z"
+    "last_failure_at": "2026-12-03T15:06:02.256Z",
+    "cooled_until": "2026-12-03T21:06:02.256Z"
   },
   "dii_mtd:csv_download:nse_fii_dii_v1": {
     "consecutive_failures": 19,
@@ -221,24 +223,24 @@
     "cooled_until": "2026-12-03T17:20:46.653Z"
   },
   "nifty_50:csv_download:nse_indices_v1": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "last_success_at": "2026-12-03T13:42:07.592Z",
-    "last_failure_at": "2026-12-02T10:57:25.845Z"
+    "last_failure_at": "2026-12-03T15:06:03.911Z"
   },
   "bank_nifty:csv_download:nse_indices_v1": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "last_success_at": "2026-12-03T13:42:08.171Z",
-    "last_failure_at": "2026-12-02T10:57:26.041Z"
+    "last_failure_at": "2026-12-03T15:06:04.164Z"
   },
   "nifty_pe_5y:csv_download:nse_pe_v1": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "last_success_at": "2026-12-03T13:42:08.636Z",
-    "last_failure_at": "2026-12-02T10:57:26.242Z"
+    "last_failure_at": "2026-12-03T15:06:04.333Z"
   },
   "india_vix:csv_download:nse_vix_v1": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "last_success_at": "2026-12-03T13:42:09.109Z",
-    "last_failure_at": "2026-12-02T10:57:26.447Z"
+    "last_failure_at": "2026-12-03T15:06:04.520Z"
   },
   "gsec_curve:json_api:ccil_v1": {
     "consecutive_failures": 0,
@@ -385,7 +387,7 @@
   "block_deals_notional:json_api:nse_api_v1": {
     "consecutive_failures": 0,
     "last_failure_at": "2026-11-02T20:51:44.374Z",
-    "last_success_at": "2026-12-03T13:42:06.630Z"
+    "last_success_at": "2026-12-03T15:06:03.701Z"
   },
   "fx_reserves:json_api:rbi_wss_v1": {
     "consecutive_failures": 0,
@@ -457,9 +459,9 @@
     "cooled_until": "2026-10-08T16:52:07.320Z"
   },
   "fii_index_fut_positioning:csv_download:nse_participant_oi_v1": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "last_success_at": "2026-12-03T13:42:05.662Z",
-    "last_failure_at": "2026-12-02T10:57:24.792Z"
+    "last_failure_at": "2026-12-03T15:06:02.845Z"
   },
   "nifty_pcr:json_api:nse_api_v1": {
     "consecutive_failures": 128,
@@ -684,19 +686,23 @@
     "cooled_until": "2026-12-03T17:20:46.270Z"
   },
   "nifty_50:html_scrape:tradingeconomics_v1": {
-    "consecutive_failures": 2,
-    "last_failure_at": "2026-12-02T10:57:25.846Z"
+    "consecutive_failures": 3,
+    "last_failure_at": "2026-12-03T15:06:03.912Z",
+    "cooled_until": "2026-12-03T21:06:03.912Z"
   },
   "bank_nifty:html_scrape:tradingeconomics_v1": {
-    "consecutive_failures": 2,
-    "last_failure_at": "2026-12-02T10:57:26.042Z"
+    "consecutive_failures": 3,
+    "last_failure_at": "2026-12-03T15:06:04.165Z",
+    "cooled_until": "2026-12-03T21:06:04.165Z"
   },
   "nifty_pe_5y:html_scrape:tradingeconomics_v1": {
-    "consecutive_failures": 2,
-    "last_failure_at": "2026-12-02T10:57:26.243Z"
+    "consecutive_failures": 3,
+    "last_failure_at": "2026-12-03T15:06:04.334Z",
+    "cooled_until": "2026-12-03T21:06:04.334Z"
   },
   "india_vix:html_scrape:tradingeconomics_v1": {
-    "consecutive_failures": 2,
-    "last_failure_at": "2026-12-02T10:57:26.448Z"
+    "consecutive_failures": 3,
+    "last_failure_at": "2026-12-03T15:06:04.521Z",
+    "cooled_until": "2026-12-03T21:06:04.521Z"
   }
 }
