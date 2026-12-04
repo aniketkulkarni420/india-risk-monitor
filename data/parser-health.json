@@ -172,9 +172,9 @@
       "last_failure_reason": "tiered: all 2 tiers failed · html_scrape:rbi_mmo_daily_v1: in cooldown | llm:google_news_llm_v1: in cooldown",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-03T16:32:35.492Z",
-      "last_success_value": 9,
-      "last_attempted_at": "2026-12-03T16:32:35.492Z"
+      "last_success_at": "2026-12-04T06:09:58.504Z",
+      "last_success_value": 10,
+      "last_attempted_at": "2026-12-04T06:09:58.504Z"
     },
     "inr_usd": {
       "last_success_at": "2026-12-03T16:32:35.622Z",
@@ -220,11 +220,11 @@
       "last_attempted_at": "2026-06-11T11:58:11.498Z"
     },
     "india_crude_basket": {
-      "last_success_at": "2026-12-04T02:47:10.973Z",
+      "last_success_at": "2026-12-04T06:21:52.928Z",
       "last_success_value": 91.7,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-04T02:47:10.973Z"
+      "last_attempted_at": "2026-12-04T06:21:52.928Z"
     },
     "gst_gross": {
       "last_failure_at": "2026-05-11T05:00:21.341Z",
@@ -290,22 +290,22 @@
       "last_attempted_at": "2026-06-11T12:00:26.546Z"
     },
     "pol_demand": {
-      "last_failure_at": "2026-12-03T11:23:54.025Z",
+      "last_failure_at": "2026-12-04T06:11:03.552Z",
       "last_failure_reason": "ppac_v1: PT_Consumption PDF link not found on index",
-      "consecutive_failures": 275,
+      "consecutive_failures": 276,
       "status": "red",
       "last_success_at": "2026-06-16T14:30:11.738Z",
       "last_success_value": 19.47,
-      "last_attempted_at": "2026-12-03T11:23:54.025Z"
+      "last_attempted_at": "2026-12-04T06:11:03.552Z"
     },
     "air_pax": {
       "last_failure_at": "2026-08-09T09:53:12.206Z",
       "last_failure_reason": "tiered: all 2 tiers failed · press_release:dgca_v1: air_pax: all sources failed [https://www.business-standard.com/topic/domestic-air-passenger-traffic: | llm:google_news_llm_v1: air_pax: 4 candidates, none yielded value · https://news.goog",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-03T11:23:58.255Z",
+      "last_success_at": "2026-12-04T06:11:05.683Z",
       "last_success_value": 132.67,
-      "last_attempted_at": "2026-12-03T11:23:58.255Z"
+      "last_attempted_at": "2026-12-04T06:11:05.683Z"
     },
     "iip_growth": {
       "last_success_at": "2026-12-03T11:23:58.502Z",
@@ -338,13 +338,13 @@
       "last_attempted_at": "2026-06-11T12:00:34.465Z"
     },
     "cement_dispatches": {
-      "last_failure_at": "2026-12-03T11:24:44.522Z",
-      "last_failure_reason": "tiered: all 4 tiers failed · pdf:eaindustry_ieci_v1: fetch failed | rss:publisher_rss_v1: publisher_rss_v1: 5 articles tried · https://www.business-standard.com/companies/news/hindustan-c: A | llm:google_news_llm_v1: cement_dispatches: 1 ca",
-      "consecutive_failures": 45,
+      "last_failure_at": "2026-12-04T06:20:26.499Z",
+      "last_failure_reason": "tiered: all 4 tiers failed · pdf:eaindustry_ieci_v1: fetch failed | rss:publisher_rss_v1: publisher_rss_v1: 5 articles tried · https://www.business-standard.com/companies/start-ups/ixana-: A | llm:google_news_llm_v1: cement_dispatches: 1 ca",
+      "consecutive_failures": 46,
       "status": "red",
       "last_success_at": "2026-10-27T15:27:10.265Z",
       "last_success_value": 40.7,
-      "last_attempted_at": "2026-12-03T11:24:44.522Z"
+      "last_attempted_at": "2026-12-04T06:20:26.499Z"
     },
     "steel_consumption": {
       "last_success_at": "2026-12-03T11:24:44.749Z",
@@ -361,40 +361,40 @@
       "last_attempted_at": "2026-12-03T11:24:44.952Z"
     },
     "eway_bills": {
-      "last_failure_at": "2026-12-03T11:24:45.466Z",
-      "last_failure_reason": "google_news_llm: 77 items, none passed filters",
-      "consecutive_failures": 36,
+      "last_failure_at": "2026-12-04T06:11:06.775Z",
+      "last_failure_reason": "google_news_llm: 76 items, none passed filters",
+      "consecutive_failures": 37,
       "status": "red",
       "last_success_at": "2026-11-01T11:57:55.801Z",
       "last_success_value": 141.5,
-      "last_attempted_at": "2026-12-03T11:24:45.466Z"
+      "last_attempted_at": "2026-12-04T06:11:06.775Z"
     },
     "fastag_toll": {
       "last_failure_at": "2026-12-02T06:55:45.882Z",
       "last_failure_reason": "tiered: all 3 tiers failed · xlsx:npci_rps_v1: NPCI RPS XLSX HTTP 504 | llm:google_news_llm_v1: fastag_toll: 6 candidates, none yielded value · https://news.google.com/rss/articles/CBMiyAFBVV95cUx | rss:google_news_rss_v1: google_news_rss: ",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-03T11:24:48.511Z",
+      "last_success_at": "2026-12-04T06:11:09.773Z",
       "last_success_value": 8223.64,
-      "last_attempted_at": "2026-12-03T11:24:48.511Z"
+      "last_attempted_at": "2026-12-04T06:11:09.773Z"
     },
     "rail_freight": {
       "last_failure_at": "2026-09-03T13:35:32.011Z",
       "last_failure_reason": "tiered: all 5 tiers failed · rss:google_news_rss_v1: google_news_rss: empty feed for \"Indian Railways freight loading million tonnes\" | llm:google_news_llm_v1: rail_freight: 6 candidates, none yielded value · https://news.google.com/rss/art",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-03T11:24:48.790Z",
+      "last_success_at": "2026-12-04T06:11:10.811Z",
       "last_success_value": 112.72,
-      "last_attempted_at": "2026-12-03T11:24:48.790Z"
+      "last_attempted_at": "2026-12-04T06:11:10.811Z"
     },
     "port_cargo": {
-      "last_failure_at": "2026-12-03T11:25:30.717Z",
-      "last_failure_reason": "tiered: all 3 tiers failed · llm:google_news_llm_v1: port_cargo: 6 candidates, none yielded value · https://news.google.com/rss/articles/CBMiekFVX3lxTFBE | rss:publisher_rss_v1: publisher_rss_v1: 5 articles tried · https://www.maritimegatew",
-      "consecutive_failures": 36,
+      "last_failure_at": "2026-12-04T06:15:38.917Z",
+      "last_failure_reason": "tiered: all 3 tiers failed · llm:google_news_llm_v1: port_cargo: 4 candidates, none yielded value · https://news.google.com/rss/articles/CBMiakFVX3lxTE01 | rss:publisher_rss_v1: publisher_rss_v1: 5 articles tried · https://www.maritimegatew",
+      "consecutive_failures": 37,
       "status": "red",
       "last_success_at": "2026-11-01T12:01:30.138Z",
       "last_success_value": 69.83,
-      "last_attempted_at": "2026-12-03T11:25:30.717Z"
+      "last_attempted_at": "2026-12-04T06:15:38.917Z"
     },
     "fiscal_deficit_pct": {
       "last_success_at": "2026-12-03T11:25:30.948Z",
@@ -452,18 +452,18 @@
       "last_failure_reason": "tiered: all 4 tiers failed · json_api:nse_api_v1: in cooldown | llm:google_news_llm_v1: in cooldown | html_render:bse_v1: in cooldown",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-03T15:06:03.703Z",
-      "last_success_value": 141.6,
-      "last_attempted_at": "2026-12-03T15:06:03.703Z"
+      "last_success_at": "2026-12-04T06:21:54.913Z",
+      "last_success_value": 256.2,
+      "last_attempted_at": "2026-12-04T06:21:54.913Z"
     },
     "fpi_debt_flows": {
       "last_failure_at": "2026-11-27T16:59:43.955Z",
       "last_failure_reason": "tiered: all 4 tiers failed · html_render:playwright_render_v1: fpi_debt_flows: playwright failed [https://www.fpi.nsdl.co.in/web/Reports/Yearwise.aspx: page.goto:  | llm:google_news_llm_v1: google_news_llm: 1 items, none passed filters | ht",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-03T16:32:32.219Z",
+      "last_success_at": "2026-12-04T06:23:11.826Z",
       "last_success_value": 1,
-      "last_attempted_at": "2026-12-03T16:32:32.219Z"
+      "last_attempted_at": "2026-12-04T06:23:11.826Z"
     },
     "vlcc_tanker_rates": {
       "last_failure_at": "2026-12-04T02:45:45.489Z",
@@ -578,5 +578,5 @@
     "red": 21,
     "total": 67
   },
-  "generated_at": "2026-12-04T02:47:10.973Z"
+  "generated_at": "2026-12-04T06:23:11.826Z"
 }
