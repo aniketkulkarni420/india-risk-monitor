@@ -193,53 +193,51 @@
     "cooled_until": "2026-11-27T22:59:26.191Z"
   },
   "fii_equity_daily:csv_download:nse_fii_dii_v1": {
-    "consecutive_failures": 3,
-    "last_success_at": "2026-12-03T02:57:52.343Z",
-    "last_failure_at": "2026-12-03T15:06:02.037Z",
-    "cooled_until": "2026-12-03T21:06:02.037Z"
+    "consecutive_failures": 0,
+    "last_success_at": "2026-12-04T19:51:14.829Z",
+    "last_failure_at": "2026-12-03T15:06:02.037Z"
   },
   "fii_equity_mtd:csv_download:nse_fii_dii_v1": {
-    "consecutive_failures": 19,
+    "consecutive_failures": 20,
     "last_success_at": "2026-11-04T19:49:15.601Z",
-    "last_failure_at": "2026-12-03T11:20:45.673Z",
-    "cooled_until": "2026-12-03T17:20:45.673Z"
+    "last_failure_at": "2026-12-04T19:51:14.927Z",
+    "cooled_until": "2026-12-05T01:51:14.927Z"
   },
   "fii_equity_cytd:csv_download:nse_fii_dii_v1": {
-    "consecutive_failures": 19,
+    "consecutive_failures": 20,
     "last_success_at": "2026-11-04T19:49:15.723Z",
-    "last_failure_at": "2026-12-03T11:20:45.961Z",
-    "cooled_until": "2026-12-03T17:20:45.961Z"
+    "last_failure_at": "2026-12-04T19:51:15.015Z",
+    "cooled_until": "2026-12-05T01:51:15.015Z"
   },
   "dii_daily:csv_download:nse_fii_dii_v1": {
-    "consecutive_failures": 3,
-    "last_success_at": "2026-12-03T02:57:52.789Z",
-    "last_failure_at": "2026-12-03T15:06:02.256Z",
-    "cooled_until": "2026-12-03T21:06:02.256Z"
+    "consecutive_failures": 0,
+    "last_success_at": "2026-12-04T19:51:15.115Z",
+    "last_failure_at": "2026-12-03T15:06:02.256Z"
   },
   "dii_mtd:csv_download:nse_fii_dii_v1": {
-    "consecutive_failures": 19,
+    "consecutive_failures": 20,
     "last_success_at": "2026-11-04T19:49:15.962Z",
-    "last_failure_at": "2026-12-03T11:20:46.653Z",
-    "cooled_until": "2026-12-03T17:20:46.653Z"
+    "last_failure_at": "2026-12-04T19:51:15.227Z",
+    "cooled_until": "2026-12-05T01:51:15.227Z"
   },
   "nifty_50:csv_download:nse_indices_v1": {
-    "consecutive_failures": 1,
-    "last_success_at": "2026-12-03T13:42:07.592Z",
+    "consecutive_failures": 0,
+    "last_success_at": "2026-12-04T19:51:16.370Z",
     "last_failure_at": "2026-12-03T15:06:03.911Z"
   },
   "bank_nifty:csv_download:nse_indices_v1": {
-    "consecutive_failures": 1,
-    "last_success_at": "2026-12-03T13:42:08.171Z",
+    "consecutive_failures": 0,
+    "last_success_at": "2026-12-04T19:51:16.484Z",
     "last_failure_at": "2026-12-03T15:06:04.164Z"
   },
   "nifty_pe_5y:csv_download:nse_pe_v1": {
-    "consecutive_failures": 1,
-    "last_success_at": "2026-12-03T13:42:08.636Z",
+    "consecutive_failures": 0,
+    "last_success_at": "2026-12-04T19:51:16.637Z",
     "last_failure_at": "2026-12-03T15:06:04.333Z"
   },
   "india_vix:csv_download:nse_vix_v1": {
-    "consecutive_failures": 1,
-    "last_success_at": "2026-12-03T13:42:09.109Z",
+    "consecutive_failures": 0,
+    "last_success_at": "2026-12-04T19:51:16.822Z",
     "last_failure_at": "2026-12-03T15:06:04.520Z"
   },
   "gsec_curve:json_api:ccil_v1": {
@@ -387,7 +385,7 @@
   "block_deals_notional:json_api:nse_api_v1": {
     "consecutive_failures": 0,
     "last_failure_at": "2026-11-02T20:51:44.374Z",
-    "last_success_at": "2026-12-04T06:21:54.910Z"
+    "last_success_at": "2026-12-04T19:51:16.103Z"
   },
   "fx_reserves:json_api:rbi_wss_v1": {
     "consecutive_failures": 0,
@@ -459,8 +457,8 @@
     "cooled_until": "2026-10-08T16:52:07.320Z"
   },
   "fii_index_fut_positioning:csv_download:nse_participant_oi_v1": {
-    "consecutive_failures": 1,
-    "last_success_at": "2026-12-03T13:42:05.662Z",
+    "consecutive_failures": 0,
+    "last_success_at": "2026-12-04T19:51:15.644Z",
     "last_failure_at": "2026-12-03T15:06:02.845Z"
   },
   "nifty_pcr:json_api:nse_api_v1": {
@@ -469,10 +467,9 @@
     "cooled_until": "2026-12-03T17:21:28.779Z"
   },
   "nifty_pcr:html_render:web_llm_v1": {
-    "consecutive_failures": 13,
+    "consecutive_failures": 0,
     "last_failure_at": "2026-12-03T11:21:27.921Z",
-    "last_success_at": "2026-11-25T20:37:37.796Z",
-    "cooled_until": "2026-12-03T17:21:27.921Z"
+    "last_success_at": "2026-12-04T19:54:04.556Z"
   },
   "baltic_dirty_tanker:json_api:hormuz_bdti_v1": {
     "consecutive_failures": 156,
@@ -625,14 +622,14 @@
     "cooled_until": "2026-12-04T07:19:08.275Z"
   },
   "fii_equity_mtd:html_render:moneycontrol_v1": {
-    "consecutive_failures": 19,
-    "last_failure_at": "2026-12-03T11:20:45.674Z",
-    "cooled_until": "2026-12-03T17:20:45.674Z"
+    "consecutive_failures": 20,
+    "last_failure_at": "2026-12-04T19:51:14.928Z",
+    "cooled_until": "2026-12-05T01:51:14.928Z"
   },
   "fii_equity_mtd:llm:google_news_llm_v1": {
-    "consecutive_failures": 19,
-    "last_failure_at": "2026-12-03T11:20:45.675Z",
-    "cooled_until": "2026-12-03T17:20:45.675Z"
+    "consecutive_failures": 20,
+    "last_failure_at": "2026-12-04T19:51:14.929Z",
+    "cooled_until": "2026-12-05T01:51:14.929Z"
   },
   "baltic_dirty_tanker:llm:google_news_llm_v1": {
     "consecutive_failures": 156,
@@ -655,14 +652,14 @@
     "cooled_until": "2026-10-27T21:27:07.838Z"
   },
   "fii_equity_cytd:html_render:moneycontrol_v1": {
-    "consecutive_failures": 19,
-    "last_failure_at": "2026-12-03T11:20:45.963Z",
-    "cooled_until": "2026-12-03T17:20:45.963Z"
+    "consecutive_failures": 20,
+    "last_failure_at": "2026-12-04T19:51:15.016Z",
+    "cooled_until": "2026-12-05T01:51:15.016Z"
   },
   "dii_mtd:html_render:moneycontrol_v1": {
-    "consecutive_failures": 19,
-    "last_failure_at": "2026-12-03T11:20:46.655Z",
-    "cooled_until": "2026-12-03T17:20:46.655Z"
+    "consecutive_failures": 20,
+    "last_failure_at": "2026-12-04T19:51:15.228Z",
+    "cooled_until": "2026-12-05T01:51:15.228Z"
   },
   "fii_equity_daily:html_render:moneycontrol_v1": {
     "consecutive_failures": 3,

@@ -779,8 +779,8 @@
   },
   "block_deals_notional": {
     "json_api:nse_api_v1": {
-      "attempts": 447,
-      "successes": 322,
+      "attempts": 448,
+      "successes": 323,
       "recent": [
         1,
         1,
@@ -813,8 +813,8 @@
         1,
         1
       ],
-      "last_success_at": "2026-12-04T06:21:54.911Z",
-      "success_rate": 0.72,
+      "last_success_at": "2026-12-04T19:51:16.103Z",
+      "success_rate": 0.721,
       "last_failure_at": "2026-11-02T20:51:44.375Z"
     },
     "html_render:bse_v1": {
@@ -1573,14 +1573,13 @@
   },
   "fii_equity_daily": {
     "csv_download:nse_fii_dii_v1": {
-      "attempts": 428,
-      "successes": 423,
+      "attempts": 429,
+      "successes": 424,
       "recent": [
         1,
         1,
         1,
         1,
-        1,
         0,
         1,
         1,
@@ -1605,9 +1604,10 @@
         1,
         0,
         0,
-        0
+        0,
+        1
       ],
-      "last_success_at": "2026-12-03T02:57:52.344Z",
+      "last_success_at": "2026-12-04T19:51:14.830Z",
       "success_rate": 0.988,
       "last_failure_at": "2026-12-03T15:06:02.038Z"
     },
@@ -1636,7 +1636,7 @@
   },
   "fii_equity_mtd": {
     "csv_download:nse_fii_dii_v1": {
-      "attempts": 413,
+      "attempts": 414,
       "successes": 393,
       "recent": [
         1,
@@ -1649,7 +1649,7 @@
         1,
         1,
         1,
-        1,
+        0,
         0,
         0,
         0,
@@ -1671,11 +1671,11 @@
         0
       ],
       "last_success_at": "2026-11-04T19:49:15.602Z",
-      "success_rate": 0.952,
-      "last_failure_at": "2026-12-03T11:20:45.673Z"
+      "success_rate": 0.949,
+      "last_failure_at": "2026-12-04T19:51:14.927Z"
     },
     "html_render:moneycontrol_v1": {
-      "attempts": 19,
+      "attempts": 20,
       "successes": 0,
       "recent": [
         0,
@@ -1696,13 +1696,14 @@
         0,
         0,
         0,
+        0,
         0
       ],
-      "last_failure_at": "2026-12-03T11:20:45.675Z",
+      "last_failure_at": "2026-12-04T19:51:14.928Z",
       "success_rate": 0
     },
     "llm:google_news_llm_v1": {
-      "attempts": 19,
+      "attempts": 20,
       "successes": 0,
       "recent": [
         0,
@@ -1723,15 +1724,16 @@
         0,
         0,
         0,
+        0,
         0
       ],
-      "last_failure_at": "2026-12-03T11:20:45.676Z",
+      "last_failure_at": "2026-12-04T19:51:14.929Z",
       "success_rate": 0
     }
   },
   "fii_equity_cytd": {
     "csv_download:nse_fii_dii_v1": {
-      "attempts": 413,
+      "attempts": 414,
       "successes": 394,
       "recent": [
         1,
@@ -1744,7 +1746,7 @@
         1,
         1,
         1,
-        1,
+        0,
         0,
         0,
         0,
@@ -1766,11 +1768,11 @@
         0
       ],
       "last_success_at": "2026-11-04T19:49:15.724Z",
-      "success_rate": 0.954,
-      "last_failure_at": "2026-12-03T11:20:45.962Z"
+      "success_rate": 0.952,
+      "last_failure_at": "2026-12-04T19:51:15.016Z"
     },
     "html_render:moneycontrol_v1": {
-      "attempts": 19,
+      "attempts": 20,
       "successes": 0,
       "recent": [
         0,
@@ -1791,22 +1793,22 @@
         0,
         0,
         0,
+        0,
         0
       ],
-      "last_failure_at": "2026-12-03T11:20:45.963Z",
+      "last_failure_at": "2026-12-04T19:51:15.017Z",
       "success_rate": 0
     }
   },
   "dii_daily": {
     "csv_download:nse_fii_dii_v1": {
-      "attempts": 428,
-      "successes": 423,
+      "attempts": 429,
+      "successes": 424,
       "recent": [
         1,
         1,
         1,
         1,
-        1,
         0,
         1,
         1,
@@ -1831,9 +1833,10 @@
         1,
         0,
         0,
-        0
+        0,
+        1
       ],
-      "last_success_at": "2026-12-03T02:57:52.789Z",
+      "last_success_at": "2026-12-04T19:51:15.115Z",
       "success_rate": 0.988,
       "last_failure_at": "2026-12-03T15:06:02.257Z"
     },
@@ -1862,7 +1865,7 @@
   },
   "dii_mtd": {
     "csv_download:nse_fii_dii_v1": {
-      "attempts": 413,
+      "attempts": 414,
       "successes": 394,
       "recent": [
         1,
@@ -1875,7 +1878,7 @@
         1,
         1,
         1,
-        1,
+        0,
         0,
         0,
         0,
@@ -1897,11 +1900,11 @@
         0
       ],
       "last_success_at": "2026-11-04T19:49:15.962Z",
-      "success_rate": 0.954,
-      "last_failure_at": "2026-12-03T11:20:46.653Z"
+      "success_rate": 0.952,
+      "last_failure_at": "2026-12-04T19:51:15.228Z"
     },
     "html_render:moneycontrol_v1": {
-      "attempts": 19,
+      "attempts": 20,
       "successes": 0,
       "recent": [
         0,
@@ -1922,22 +1925,22 @@
         0,
         0,
         0,
+        0,
         0
       ],
-      "last_failure_at": "2026-12-03T11:20:46.655Z",
+      "last_failure_at": "2026-12-04T19:51:15.229Z",
       "success_rate": 0
     }
   },
   "nifty_50": {
     "csv_download:nse_indices_v1": {
-      "attempts": 428,
-      "successes": 425,
+      "attempts": 429,
+      "successes": 426,
       "recent": [
         1,
         1,
         1,
         1,
-        1,
         0,
         1,
         1,
@@ -1962,9 +1965,10 @@
         1,
         1,
         1,
-        0
+        0,
+        1
       ],
-      "last_success_at": "2026-12-03T13:42:07.615Z",
+      "last_success_at": "2026-12-04T19:51:16.371Z",
       "success_rate": 0.993,
       "last_failure_at": "2026-12-03T15:06:03.911Z"
     },
@@ -1982,14 +1986,13 @@
   },
   "bank_nifty": {
     "csv_download:nse_indices_v1": {
-      "attempts": 428,
-      "successes": 425,
+      "attempts": 429,
+      "successes": 426,
       "recent": [
         1,
         1,
         1,
         1,
-        1,
         0,
         1,
         1,
@@ -2014,9 +2017,10 @@
         1,
         1,
         1,
-        0
+        0,
+        1
       ],
-      "last_success_at": "2026-12-03T13:42:08.172Z",
+      "last_success_at": "2026-12-04T19:51:16.484Z",
       "success_rate": 0.993,
       "last_failure_at": "2026-12-03T15:06:04.165Z"
     },
@@ -2034,14 +2038,13 @@
   },
   "nifty_pe_5y": {
     "csv_download:nse_pe_v1": {
-      "attempts": 428,
-      "successes": 425,
+      "attempts": 429,
+      "successes": 426,
       "recent": [
         1,
         1,
         1,
         1,
-        1,
         0,
         1,
         1,
@@ -2066,9 +2069,10 @@
         1,
         1,
         1,
-        0
+        0,
+        1
       ],
-      "last_success_at": "2026-12-03T13:42:08.637Z",
+      "last_success_at": "2026-12-04T19:51:16.637Z",
       "success_rate": 0.993,
       "last_failure_at": "2026-12-03T15:06:04.334Z"
     },
@@ -2086,14 +2090,13 @@
   },
   "india_vix": {
     "csv_download:nse_vix_v1": {
-      "attempts": 428,
-      "successes": 425,
+      "attempts": 429,
+      "successes": 426,
       "recent": [
         1,
         1,
         1,
         1,
-        1,
         0,
         1,
         1,
@@ -2118,9 +2121,10 @@
         1,
         1,
         1,
-        0
+        0,
+        1
       ],
-      "last_success_at": "2026-12-03T13:42:09.110Z",
+      "last_success_at": "2026-12-04T19:51:16.823Z",
       "success_rate": 0.993,
       "last_failure_at": "2026-12-03T15:06:04.521Z"
     },
@@ -3062,14 +3066,13 @@
   },
   "fii_index_fut_positioning": {
     "csv_download:nse_participant_oi_v1": {
-      "attempts": 410,
-      "successes": 407,
+      "attempts": 411,
+      "successes": 408,
       "recent": [
         1,
         1,
         1,
         1,
-        1,
         0,
         1,
         1,
@@ -3094,9 +3097,10 @@
         1,
         1,
         1,
-        0
+        0,
+        1
       ],
-      "last_success_at": "2026-12-03T13:42:05.686Z",
+      "last_success_at": "2026-12-04T19:51:15.645Z",
       "success_rate": 0.993,
       "last_failure_at": "2026-12-03T15:06:02.846Z"
     }
@@ -3141,10 +3145,9 @@
       "success_rate": 0
     },
     "html_render:web_llm_v1": {
-      "attempts": 293,
-      "successes": 142,
+      "attempts": 294,
+      "successes": 143,
       "recent": [
-        0,
         0,
         0,
         0,
@@ -3173,11 +3176,12 @@
         0,
         0,
         0,
-        0
+        0,
+        1
       ],
       "last_failure_at": "2026-12-03T11:21:27.922Z",
-      "success_rate": 0.485,
-      "last_success_at": "2026-11-25T20:37:37.797Z"
+      "success_rate": 0.486,
+      "last_success_at": "2026-12-04T19:54:04.557Z"
     }
   },
   "baltic_dirty_tanker": {

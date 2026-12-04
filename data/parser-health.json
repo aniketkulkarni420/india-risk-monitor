@@ -55,90 +55,90 @@
       "last_attempted_at": "2026-12-04T02:45:46.503Z"
     },
     "fii_equity_daily": {
-      "last_success_at": "2026-12-03T02:57:52.345Z",
-      "last_success_value": 1288.4,
-      "consecutive_failures": 3,
-      "status": "red",
-      "last_attempted_at": "2026-12-03T15:06:02.039Z",
+      "last_success_at": "2026-12-04T19:51:14.832Z",
+      "last_success_value": -456.31,
+      "consecutive_failures": 0,
+      "status": "green",
+      "last_attempted_at": "2026-12-04T19:51:14.832Z",
       "last_failure_at": "2026-12-03T15:06:02.039Z",
       "last_failure_reason": "tiered: all 3 tiers failed · csv_download:nse_fii_dii_v1: NSE https://www.nseindia.com/api/fiidiiTradeReact → 403 Forbidden | html_render:moneycontrol_v1: in cooldown | llm:google_news_llm_v1: in cooldown"
     },
     "fii_equity_mtd": {
       "last_success_at": "2026-11-04T19:49:15.603Z",
       "last_success_value": 7284.03,
-      "consecutive_failures": 34,
+      "consecutive_failures": 35,
       "status": "red",
-      "last_attempted_at": "2026-12-03T15:06:02.041Z",
-      "last_failure_at": "2026-12-03T15:06:02.041Z",
-      "last_failure_reason": "tiered: all 3 tiers failed · csv_download:nse_fii_dii_v1: in cooldown | html_render:moneycontrol_v1: in cooldown | llm:google_news_llm_v1: in cooldown"
+      "last_attempted_at": "2026-12-04T19:51:14.930Z",
+      "last_failure_at": "2026-12-04T19:51:14.930Z",
+      "last_failure_reason": "tiered: all 3 tiers failed · csv_download:nse_fii_dii_v1: nse_fii_dii_v1 gives the daily net only; no fii_equity_mtd total in this endpoint | html_render:moneycontrol_v1: No moneycontrol_v1 config for fii_equity_mtd | llm:google_news_llm_v1"
     },
     "fii_equity_cytd": {
       "last_success_at": "2026-11-04T19:49:15.725Z",
       "last_success_value": 7284.03,
-      "consecutive_failures": 34,
+      "consecutive_failures": 35,
       "status": "red",
-      "last_attempted_at": "2026-12-03T15:06:02.042Z",
-      "last_failure_at": "2026-12-03T15:06:02.042Z",
-      "last_failure_reason": "tiered: all 2 tiers failed · csv_download:nse_fii_dii_v1: in cooldown | html_render:moneycontrol_v1: in cooldown"
+      "last_attempted_at": "2026-12-04T19:51:15.017Z",
+      "last_failure_at": "2026-12-04T19:51:15.017Z",
+      "last_failure_reason": "tiered: all 2 tiers failed · csv_download:nse_fii_dii_v1: nse_fii_dii_v1 gives the daily net only; no fii_equity_cytd total in this endpoint | html_render:moneycontrol_v1: No moneycontrol_v1 config for fii_equity_cytd"
     },
     "dii_daily": {
-      "last_success_at": "2026-12-03T02:57:52.790Z",
-      "last_success_value": 2268.03,
-      "consecutive_failures": 3,
-      "status": "red",
-      "last_attempted_at": "2026-12-03T15:06:02.258Z",
+      "last_success_at": "2026-12-04T19:51:15.116Z",
+      "last_success_value": 743.19,
+      "consecutive_failures": 0,
+      "status": "green",
+      "last_attempted_at": "2026-12-04T19:51:15.116Z",
       "last_failure_at": "2026-12-03T15:06:02.258Z",
       "last_failure_reason": "tiered: all 3 tiers failed · csv_download:nse_fii_dii_v1: NSE https://www.nseindia.com/api/fiidiiTradeReact → 403 Forbidden | html_render:moneycontrol_v1: in cooldown | llm:google_news_llm_v1: in cooldown"
     },
     "dii_mtd": {
       "last_success_at": "2026-11-04T19:49:15.963Z",
       "last_success_value": -3712.23,
-      "consecutive_failures": 34,
+      "consecutive_failures": 35,
       "status": "red",
-      "last_attempted_at": "2026-12-03T15:06:02.259Z",
-      "last_failure_at": "2026-12-03T15:06:02.259Z",
-      "last_failure_reason": "tiered: all 2 tiers failed · csv_download:nse_fii_dii_v1: in cooldown | html_render:moneycontrol_v1: in cooldown"
+      "last_attempted_at": "2026-12-04T19:51:15.229Z",
+      "last_failure_at": "2026-12-04T19:51:15.229Z",
+      "last_failure_reason": "tiered: all 2 tiers failed · csv_download:nse_fii_dii_v1: nse_fii_dii_v1 gives the daily net only; no dii_mtd total in this endpoint | html_render:moneycontrol_v1: No moneycontrol_v1 config for dii_mtd"
     },
     "absorption_ratio": {
-      "last_success_at": "2026-12-03T15:06:02.263Z",
-      "last_success_value": 1.76,
+      "last_success_at": "2026-12-04T19:51:15.233Z",
+      "last_success_value": 1.63,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-03T15:06:02.263Z"
+      "last_attempted_at": "2026-12-04T19:51:15.233Z"
     },
     "nifty_50": {
-      "last_success_at": "2026-12-03T13:42:07.732Z",
-      "last_success_value": 25648.5,
-      "consecutive_failures": 1,
-      "status": "amber",
-      "last_attempted_at": "2026-12-03T15:06:03.913Z",
+      "last_success_at": "2026-12-04T19:51:16.374Z",
+      "last_success_value": 25698.9,
+      "consecutive_failures": 0,
+      "status": "green",
+      "last_attempted_at": "2026-12-04T19:51:16.374Z",
       "last_failure_at": "2026-12-03T15:06:03.913Z",
       "last_failure_reason": "tiered: all 2 tiers failed · csv_download:nse_indices_v1: NSE allIndices → 403 | html_scrape:tradingeconomics_v1: No TE extractor mapped for nifty_50"
     },
     "bank_nifty": {
-      "last_success_at": "2026-12-03T13:42:08.175Z",
-      "last_success_value": 63275.7,
-      "consecutive_failures": 1,
-      "status": "amber",
-      "last_attempted_at": "2026-12-03T15:06:04.166Z",
+      "last_success_at": "2026-12-04T19:51:16.487Z",
+      "last_success_value": 64118.75,
+      "consecutive_failures": 0,
+      "status": "green",
+      "last_attempted_at": "2026-12-04T19:51:16.487Z",
       "last_failure_at": "2026-12-03T15:06:04.166Z",
       "last_failure_reason": "tiered: all 2 tiers failed · csv_download:nse_indices_v1: NSE allIndices → 403 | html_scrape:tradingeconomics_v1: No TE extractor mapped for bank_nifty"
     },
     "nifty_pe_5y": {
-      "last_success_at": "2026-12-03T13:42:08.638Z",
-      "last_success_value": 20.89,
-      "consecutive_failures": 1,
-      "status": "amber",
-      "last_attempted_at": "2026-12-03T15:06:04.335Z",
+      "last_success_at": "2026-12-04T19:51:16.638Z",
+      "last_success_value": 20.93,
+      "consecutive_failures": 0,
+      "status": "green",
+      "last_attempted_at": "2026-12-04T19:51:16.638Z",
       "last_failure_at": "2026-12-03T15:06:04.335Z",
       "last_failure_reason": "tiered: all 2 tiers failed · csv_download:nse_pe_v1: NSE allIndices → 403 | html_scrape:tradingeconomics_v1: No TE extractor mapped for nifty_pe_5y"
     },
     "india_vix": {
-      "last_success_at": "2026-12-03T13:42:09.112Z",
-      "last_success_value": 15.33,
-      "consecutive_failures": 1,
-      "status": "amber",
-      "last_attempted_at": "2026-12-03T15:06:04.522Z",
+      "last_success_at": "2026-12-04T19:51:16.825Z",
+      "last_success_value": 15.02,
+      "consecutive_failures": 0,
+      "status": "green",
+      "last_attempted_at": "2026-12-04T19:51:16.825Z",
       "last_failure_at": "2026-12-03T15:06:04.522Z",
       "last_failure_reason": "tiered: all 2 tiers failed · csv_download:nse_vix_v1: NSE allIndices → 403 | html_scrape:tradingeconomics_v1: No TE extractor mapped for india_vix"
     },
@@ -452,9 +452,9 @@
       "last_failure_reason": "tiered: all 4 tiers failed · json_api:nse_api_v1: in cooldown | llm:google_news_llm_v1: in cooldown | html_render:bse_v1: in cooldown",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-04T06:21:54.913Z",
+      "last_success_at": "2026-12-04T19:51:16.104Z",
       "last_success_value": 256.2,
-      "last_attempted_at": "2026-12-04T06:21:54.913Z"
+      "last_attempted_at": "2026-12-04T19:51:16.104Z"
     },
     "fpi_debt_flows": {
       "last_failure_at": "2026-11-27T16:59:43.955Z",
@@ -493,21 +493,21 @@
       "last_attempted_at": "2026-12-04T16:44:08.220Z"
     },
     "fii_index_fut_positioning": {
-      "last_attempted_at": "2026-12-03T15:06:02.846Z",
-      "last_success_at": "2026-12-03T13:42:05.699Z",
-      "last_success_value": -94514,
-      "consecutive_failures": 1,
-      "status": "amber",
+      "last_attempted_at": "2026-12-04T19:51:15.646Z",
+      "last_success_at": "2026-12-04T19:51:15.646Z",
+      "last_success_value": -89206,
+      "consecutive_failures": 0,
+      "status": "green",
       "last_failure_at": "2026-12-03T15:06:02.846Z",
       "last_failure_reason": "tiered: all 1 tiers failed · csv_download:nse_participant_oi_v1: participant OI: no CSV found in last 6 days"
     },
     "nifty_pcr": {
-      "last_attempted_at": "2026-12-03T15:06:04.523Z",
+      "last_attempted_at": "2026-12-04T19:54:04.559Z",
       "last_failure_at": "2026-12-03T15:06:04.523Z",
       "last_failure_reason": "tiered: all 2 tiers failed · html_render:web_llm_v1: in cooldown | json_api:nse_api_v1: in cooldown",
-      "consecutive_failures": 24,
-      "status": "red",
-      "last_success_at": "2026-11-25T20:37:37.799Z",
+      "consecutive_failures": 0,
+      "status": "green",
+      "last_success_at": "2026-12-04T19:54:04.559Z",
       "last_success_value": 0.79
     },
     "baltic_dirty_tanker": {
@@ -573,10 +573,10 @@
     }
   },
   "summary": {
-    "green": 40,
-    "amber": 6,
-    "red": 21,
+    "green": 48,
+    "amber": 1,
+    "red": 18,
     "total": 67
   },
-  "generated_at": "2026-12-04T16:44:08.220Z"
+  "generated_at": "2026-12-04T19:54:04.559Z"
 }
