@@ -55,90 +55,90 @@
       "last_attempted_at": "2026-12-08T21:19:20.656Z"
     },
     "fii_equity_daily": {
-      "last_success_at": "2026-12-08T21:21:31.065Z",
+      "last_success_at": "2026-12-08T22:34:09.380Z",
       "last_success_value": -10230.39,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-08T21:21:31.065Z",
+      "last_attempted_at": "2026-12-08T22:34:09.380Z",
       "last_failure_at": "2026-12-03T15:06:02.039Z",
       "last_failure_reason": "tiered: all 3 tiers failed · csv_download:nse_fii_dii_v1: NSE https://www.nseindia.com/api/fiidiiTradeReact → 403 Forbidden | html_render:moneycontrol_v1: in cooldown | llm:google_news_llm_v1: in cooldown"
     },
     "fii_equity_mtd": {
       "last_success_at": "2026-11-04T19:49:15.603Z",
       "last_success_value": 7284.03,
-      "consecutive_failures": 45,
+      "consecutive_failures": 46,
       "status": "red",
-      "last_attempted_at": "2026-12-08T21:21:31.235Z",
-      "last_failure_at": "2026-12-08T21:21:31.235Z",
-      "last_failure_reason": "tiered: all 3 tiers failed · csv_download:nse_fii_dii_v1: nse_fii_dii_v1 gives the daily net only; no fii_equity_mtd total in this endpoint | html_render:moneycontrol_v1: No moneycontrol_v1 config for fii_equity_mtd | llm:google_news_llm_v1"
+      "last_attempted_at": "2026-12-08T22:34:09.382Z",
+      "last_failure_at": "2026-12-08T22:34:09.382Z",
+      "last_failure_reason": "tiered: all 3 tiers failed · csv_download:nse_fii_dii_v1: in cooldown | html_render:moneycontrol_v1: in cooldown | llm:google_news_llm_v1: in cooldown"
     },
     "fii_equity_cytd": {
       "last_success_at": "2026-11-04T19:49:15.725Z",
       "last_success_value": 7284.03,
-      "consecutive_failures": 45,
+      "consecutive_failures": 46,
       "status": "red",
-      "last_attempted_at": "2026-12-08T21:21:31.349Z",
-      "last_failure_at": "2026-12-08T21:21:31.349Z",
-      "last_failure_reason": "tiered: all 2 tiers failed · csv_download:nse_fii_dii_v1: nse_fii_dii_v1 gives the daily net only; no fii_equity_cytd total in this endpoint | html_render:moneycontrol_v1: No moneycontrol_v1 config for fii_equity_cytd"
+      "last_attempted_at": "2026-12-08T22:34:09.383Z",
+      "last_failure_at": "2026-12-08T22:34:09.383Z",
+      "last_failure_reason": "tiered: all 2 tiers failed · csv_download:nse_fii_dii_v1: in cooldown | html_render:moneycontrol_v1: in cooldown"
     },
     "dii_daily": {
-      "last_success_at": "2026-12-08T21:21:31.451Z",
+      "last_success_at": "2026-12-08T22:34:09.550Z",
       "last_success_value": 14879.4,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-08T21:21:31.451Z",
+      "last_attempted_at": "2026-12-08T22:34:09.550Z",
       "last_failure_at": "2026-12-03T15:06:02.258Z",
       "last_failure_reason": "tiered: all 3 tiers failed · csv_download:nse_fii_dii_v1: NSE https://www.nseindia.com/api/fiidiiTradeReact → 403 Forbidden | html_render:moneycontrol_v1: in cooldown | llm:google_news_llm_v1: in cooldown"
     },
     "dii_mtd": {
       "last_success_at": "2026-11-04T19:49:15.963Z",
       "last_success_value": -3712.23,
-      "consecutive_failures": 45,
+      "consecutive_failures": 46,
       "status": "red",
-      "last_attempted_at": "2026-12-08T21:21:31.546Z",
-      "last_failure_at": "2026-12-08T21:21:31.546Z",
-      "last_failure_reason": "tiered: all 2 tiers failed · csv_download:nse_fii_dii_v1: nse_fii_dii_v1 gives the daily net only; no dii_mtd total in this endpoint | html_render:moneycontrol_v1: No moneycontrol_v1 config for dii_mtd"
+      "last_attempted_at": "2026-12-08T22:34:09.551Z",
+      "last_failure_at": "2026-12-08T22:34:09.551Z",
+      "last_failure_reason": "tiered: all 2 tiers failed · csv_download:nse_fii_dii_v1: in cooldown | html_render:moneycontrol_v1: in cooldown"
     },
     "absorption_ratio": {
-      "last_success_at": "2026-12-08T21:21:31.550Z",
+      "last_success_at": "2026-12-08T22:34:09.554Z",
       "last_success_value": 1.45,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-08T21:21:31.550Z"
+      "last_attempted_at": "2026-12-08T22:34:09.554Z"
     },
     "nifty_50": {
-      "last_success_at": "2026-12-08T21:21:33.052Z",
+      "last_success_at": "2026-12-08T22:34:11.946Z",
       "last_success_value": 25935.35,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-08T21:21:33.052Z",
+      "last_attempted_at": "2026-12-08T22:34:11.946Z",
       "last_failure_at": "2026-12-03T15:06:03.913Z",
       "last_failure_reason": "tiered: all 2 tiers failed · csv_download:nse_indices_v1: NSE allIndices → 403 | html_scrape:tradingeconomics_v1: No TE extractor mapped for nifty_50"
     },
     "bank_nifty": {
-      "last_success_at": "2026-12-08T21:21:33.285Z",
+      "last_success_at": "2026-12-08T22:34:12.542Z",
       "last_success_value": 64155.65,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-08T21:21:33.285Z",
+      "last_attempted_at": "2026-12-08T22:34:12.542Z",
       "last_failure_at": "2026-12-03T15:06:04.166Z",
       "last_failure_reason": "tiered: all 2 tiers failed · csv_download:nse_indices_v1: NSE allIndices → 403 | html_scrape:tradingeconomics_v1: No TE extractor mapped for bank_nifty"
     },
     "nifty_pe_5y": {
-      "last_success_at": "2026-12-08T21:21:33.470Z",
+      "last_success_at": "2026-12-08T22:34:13.176Z",
       "last_success_value": 21.13,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-08T21:21:33.470Z",
+      "last_attempted_at": "2026-12-08T22:34:13.176Z",
       "last_failure_at": "2026-12-03T15:06:04.335Z",
       "last_failure_reason": "tiered: all 2 tiers failed · csv_download:nse_pe_v1: NSE allIndices → 403 | html_scrape:tradingeconomics_v1: No TE extractor mapped for nifty_pe_5y"
     },
     "india_vix": {
-      "last_success_at": "2026-12-08T21:21:33.777Z",
+      "last_success_at": "2026-12-08T22:34:13.470Z",
       "last_success_value": 14.43,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-08T21:21:33.777Z",
+      "last_attempted_at": "2026-12-08T22:34:13.470Z",
       "last_failure_at": "2026-12-03T15:06:04.522Z",
       "last_failure_reason": "tiered: all 2 tiers failed · csv_download:nse_vix_v1: NSE allIndices → 403 | html_scrape:tradingeconomics_v1: No TE extractor mapped for india_vix"
     },
@@ -452,9 +452,9 @@
       "last_failure_reason": "tiered: all 4 tiers failed · json_api:nse_api_v1: nse_api_v1: block_deals_notional — no extractable value from https://www.nseindia.com/api/block-deal | llm:google_news_llm_v1: in cooldown | html_render:bse_v1: in cooldown",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-08T21:21:32.452Z",
+      "last_success_at": "2026-12-08T22:34:11.350Z",
       "last_success_value": 258.5,
-      "last_attempted_at": "2026-12-08T21:21:32.452Z"
+      "last_attempted_at": "2026-12-08T22:34:11.350Z"
     },
     "fpi_debt_flows": {
       "last_failure_at": "2026-11-27T16:59:43.955Z",
@@ -493,8 +493,8 @@
       "last_attempted_at": "2026-12-08T21:23:35.126Z"
     },
     "fii_index_fut_positioning": {
-      "last_attempted_at": "2026-12-08T21:21:32.002Z",
-      "last_success_at": "2026-12-08T21:21:32.002Z",
+      "last_attempted_at": "2026-12-08T22:34:10.880Z",
+      "last_success_at": "2026-12-08T22:34:10.880Z",
       "last_success_value": -86488,
       "consecutive_failures": 0,
       "status": "green",
@@ -502,10 +502,10 @@
       "last_failure_reason": "tiered: all 1 tiers failed · csv_download:nse_participant_oi_v1: participant OI: no CSV found in last 6 days"
     },
     "nifty_pcr": {
-      "last_attempted_at": "2026-12-08T21:22:02.540Z",
-      "last_failure_at": "2026-12-08T21:22:02.540Z",
-      "last_failure_reason": "tiered: all 2 tiers failed · html_render:web_llm_v1: web_llm_v1: all 2 sources failed · https://www.niftytrader.in/nse-option-chain/nifty: All LLM provid | json_api:nse_api_v1: nse_api_v1: nifty_pcr — no extractable value from https://www.n",
-      "consecutive_failures": 8,
+      "last_attempted_at": "2026-12-08T22:34:13.471Z",
+      "last_failure_at": "2026-12-08T22:34:13.471Z",
+      "last_failure_reason": "tiered: all 2 tiers failed · html_render:web_llm_v1: in cooldown | json_api:nse_api_v1: in cooldown",
+      "consecutive_failures": 9,
       "status": "red",
       "last_success_at": "2026-12-05T12:30:43.587Z",
       "last_success_value": 0.79
@@ -578,5 +578,5 @@
     "red": 16,
     "total": 67
   },
-  "generated_at": "2026-12-08T21:27:38.984Z"
+  "generated_at": "2026-12-08T22:34:13.471Z"
 }
