@@ -7,7 +7,7 @@
   "value": 10,
   "unit": "bps",
   "value_format": "bps",
-  "as_of": "2026-12-06T22:07:21.917Z",
+  "as_of": "2026-12-08T03:08:29.514Z",
   "as_of_period": "live",
   "mom_pct": -300,
   "yoy_pct": 17.47,
@@ -15,7 +15,7 @@
   "sparkline_12m": [
     9,
     9,
-    9,
+    10,
     10,
     10,
     10,
@@ -48,14 +48,14 @@
     }
   ],
   "verification_state": "verified",
-  "last_verified_at": "2026-12-06T22:07:21.918Z",
+  "last_verified_at": "2026-12-08T03:08:29.516Z",
   "why_it_matters": "Negative spread = surplus liquidity, call rate below repo. Spread compression toward 0 signals tightening — often precedes RBI action.",
   "linked_metrics": [
     "banking_liquidity",
     "repo_rate",
     "gsec_curve"
   ],
-  "data_origin": "primary",
+  "data_origin": "local_cache",
   "last_live_fetch_at": "2026-12-06T22:07:21.918Z",
   "_reliability_optimized_at": "2026-06-09T04:59:56.666Z",
   "_source_count_actual": 1,
