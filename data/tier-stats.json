@@ -719,8 +719,8 @@
   },
   "india_crude_basket": {
     "press_release:ppac_v1": {
-      "attempts": 806,
-      "successes": 806,
+      "attempts": 807,
+      "successes": 807,
       "recent": [
         1,
         1,
@@ -753,7 +753,7 @@
         1,
         1
       ],
-      "last_success_at": "2026-12-07T14:03:05.007Z",
+      "last_success_at": "2026-12-08T12:05:17.574Z",
       "success_rate": 1
     }
   },
@@ -1143,7 +1143,7 @@
       "success_rate": 1
     },
     "llm:google_news_llm_v1": {
-      "attempts": 302,
+      "attempts": 303,
       "successes": 26,
       "recent": [
         0,
@@ -1177,7 +1177,7 @@
         0,
         0
       ],
-      "last_failure_at": "2026-12-07T09:57:20.804Z",
+      "last_failure_at": "2026-12-08T11:58:04.451Z",
       "success_rate": 0.086,
       "last_success_at": "2026-07-17T04:58:25.550Z"
     }
@@ -1245,7 +1245,7 @@
       "success_rate": 0
     },
     "json_api:hormuz_watch_v1": {
-      "attempts": 50,
+      "attempts": 51,
       "successes": 34,
       "recent": [
         1,
@@ -1254,7 +1254,6 @@
         1,
         1,
         1,
-        1,
         0,
         0,
         0,
@@ -1277,17 +1276,18 @@
         1,
         1,
         1,
-        1
+        1,
+        0
       ],
       "last_success_at": "2026-12-07T14:01:32.839Z",
-      "success_rate": 0.68,
-      "last_failure_at": "2026-12-03T11:17:28.909Z"
+      "success_rate": 0.667,
+      "last_failure_at": "2026-12-08T11:58:05.013Z"
     }
   },
   "gold_usd": {
     "json_api:public_gold_v1": {
-      "attempts": 706,
-      "successes": 696,
+      "attempts": 707,
+      "successes": 697,
       "recent": [
         1,
         1,
@@ -1320,7 +1320,7 @@
         1,
         1
       ],
-      "last_success_at": "2026-12-07T14:01:32.977Z",
+      "last_success_at": "2026-12-08T11:58:05.080Z",
       "success_rate": 0.986,
       "last_failure_at": "2026-10-08T10:52:07.318Z"
     },
@@ -1361,8 +1361,8 @@
   },
   "dxy": {
     "json_api:public_dxy_v1": {
-      "attempts": 706,
-      "successes": 703,
+      "attempts": 707,
+      "successes": 704,
       "recent": [
         1,
         1,
@@ -1395,7 +1395,7 @@
         1,
         1
       ],
-      "last_success_at": "2026-12-07T14:01:33.029Z",
+      "last_success_at": "2026-12-08T11:58:05.177Z",
       "success_rate": 0.996,
       "last_failure_at": "2026-06-06T05:49:41.177Z"
     },
@@ -3207,7 +3207,7 @@
   },
   "baltic_dirty_tanker": {
     "json_api:hormuz_bdti_v1": {
-      "attempts": 439,
+      "attempts": 440,
       "successes": 278,
       "recent": [
         0,
@@ -3242,11 +3242,11 @@
         0
       ],
       "last_success_at": "2026-08-20T09:43:04.409Z",
-      "success_rate": 0.633,
-      "last_failure_at": "2026-12-07T09:57:20.419Z"
+      "success_rate": 0.632,
+      "last_failure_at": "2026-12-08T11:58:04.146Z"
     },
     "llm:google_news_llm_v1": {
-      "attempts": 161,
+      "attempts": 162,
       "successes": 0,
       "recent": [
         0,
@@ -3280,7 +3280,7 @@
         0,
         0
       ],
-      "last_failure_at": "2026-12-07T09:57:20.421Z",
+      "last_failure_at": "2026-12-08T11:58:04.147Z",
       "success_rate": 0
     }
   },
@@ -3324,8 +3324,8 @@
       "success_rate": 0
     },
     "rss:google_news_rss_v1": {
-      "attempts": 465,
-      "successes": 288,
+      "attempts": 466,
+      "successes": 289,
       "recent": [
         0,
         0,
@@ -3342,10 +3342,10 @@
         0,
         0,
         0,
-        0,
         1,
         1,
         0,
+        1,
         1,
         1,
         1,
@@ -3358,14 +3358,14 @@
         1,
         1
       ],
-      "last_success_at": "2026-12-07T14:01:33.621Z",
-      "success_rate": 0.619,
+      "last_success_at": "2026-12-08T11:58:05.490Z",
+      "success_rate": 0.62,
       "last_failure_at": "2026-12-05T10:01:24.119Z"
     }
   },
   "gift_nifty": {
     "html_render:web_llm_v1": {
-      "attempts": 181,
+      "attempts": 182,
       "successes": 0,
       "recent": [
         0,
@@ -3399,17 +3399,16 @@
         0,
         0
       ],
-      "last_failure_at": "2026-12-07T09:58:48.788Z",
+      "last_failure_at": "2026-12-08T12:03:46.061Z",
       "success_rate": 0
     },
     "llm:google_news_llm_v1": {
-      "attempts": 499,
+      "attempts": 500,
       "successes": 277,
       "recent": [
         0,
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -3431,6 +3430,7 @@
         1,
         1,
         1,
+        0,
         0,
         0,
         0,
@@ -3438,8 +3438,8 @@
         0
       ],
       "last_success_at": "2026-12-05T12:28:59.130Z",
-      "success_rate": 0.555,
-      "last_failure_at": "2026-12-07T09:58:26.825Z"
+      "success_rate": 0.554,
+      "last_failure_at": "2026-12-08T12:03:17.550Z"
     }
   },
   "net_sip_inflows": {
@@ -4037,8 +4037,8 @@
       "success_rate": 0
     },
     "llm:google_news_llm_v1": {
-      "attempts": 200,
-      "successes": 22,
+      "attempts": 201,
+      "successes": 23,
       "recent": [
         0,
         0,
@@ -4046,7 +4046,6 @@
         0,
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -4069,11 +4068,12 @@
         1,
         0,
         0,
-        0
+        0,
+        1
       ],
       "last_failure_at": "2026-12-07T14:01:25.468Z",
-      "success_rate": 0.11,
-      "last_success_at": "2026-12-06T22:04:34.601Z"
+      "success_rate": 0.114,
+      "last_success_at": "2026-12-08T11:58:03.913Z"
     },
     "html_scrape:hormuz_multitracker_v1": {
       "attempts": 294,
