@@ -1,11 +1,11 @@
 {
   "parsers": {
     "hormuz_throughput": {
-      "last_success_at": "2026-12-08T11:58:03.915Z",
+      "last_success_at": "2026-12-09T11:49:58.201Z",
       "last_success_value": 3,
-      "consecutive_failures": 2,
-      "status": "amber",
-      "last_attempted_at": "2026-12-08T21:19:19.028Z",
+      "consecutive_failures": 0,
+      "status": "green",
+      "last_attempted_at": "2026-12-09T11:49:58.201Z",
       "last_failure_at": "2026-12-08T21:19:19.028Z",
       "last_failure_reason": "tiered: all 4 tiers failed · llm:google_news_llm_v1: hormuz_throughput: 4 candidates, none yielded value · https://news.google.com/rss/articles/CBMidEFVX | html_scrape:hormuz_multitracker_v1: hormuz_multitracker: 0 of 4 trackers usable · ho"
     },
@@ -21,27 +21,27 @@
     "brent_crude": {
       "last_success_at": "2026-12-07T14:01:32.845Z",
       "last_success_value": 98.28,
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "status": "red",
-      "last_attempted_at": "2026-12-08T21:19:19.929Z",
-      "last_failure_at": "2026-12-08T21:19:19.929Z",
+      "last_attempted_at": "2026-12-09T11:50:01.542Z",
+      "last_failure_at": "2026-12-09T11:50:01.542Z",
       "last_failure_reason": "tiered: all 1 tiers failed · json_api:hormuz_watch_v1: OLD DATA rejected (as_of 2026-12-01 · 8d > 7d for Daily)"
     },
     "gold_usd": {
-      "last_success_at": "2026-12-08T21:19:20.080Z",
-      "last_success_value": 3762.33,
+      "last_success_at": "2026-12-09T11:50:01.616Z",
+      "last_success_value": 3776.19,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-08T21:19:20.080Z",
+      "last_attempted_at": "2026-12-09T11:50:01.616Z",
       "last_failure_at": "2026-10-08T10:52:07.321Z",
       "last_failure_reason": "tiered: all 3 tiers failed · json_api:public_gold_v1: https://tradingeconomics.com/commodity/gold: pattern not matched (selector tuning needed) | json_api:dbnomics_v1: No dbnomics config for gold_usd | llm:google_news_llm_v1: No google_news"
     },
     "dxy": {
-      "last_success_at": "2026-12-08T21:19:20.168Z",
-      "last_success_value": 104.717,
+      "last_success_at": "2026-12-09T11:50:01.762Z",
+      "last_success_value": 104.786,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-08T21:19:20.168Z",
+      "last_attempted_at": "2026-12-09T11:50:01.762Z",
       "last_failure_at": "2026-06-06T05:49:41.178Z",
       "last_failure_reason": "tiered: all 2 tiers failed · json_api:public_dxy_v1: https://tradingeconomics.com/united-states/currency → 405 | json_api:dbnomics_v1: No dbnomics config for dxy"
     },
@@ -50,9 +50,9 @@
       "last_failure_reason": "tiered: all 2 tiers failed · rss:google_news_rss_v1: google_news_rss: 71 items, none matched · tried: India’s power consumption rises 11% to 136.54 billi | json_api:gridindia_v1: fetch failed",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-08T21:19:20.656Z",
+      "last_success_at": "2026-12-09T11:50:02.226Z",
       "last_success_value": 240,
-      "last_attempted_at": "2026-12-08T21:19:20.656Z"
+      "last_attempted_at": "2026-12-09T11:50:02.226Z"
     },
     "fii_equity_daily": {
       "last_success_at": "2026-12-08T23:35:49.243Z",
@@ -220,11 +220,11 @@
       "last_attempted_at": "2026-06-11T11:58:11.498Z"
     },
     "india_crude_basket": {
-      "last_success_at": "2026-12-08T21:21:30.471Z",
+      "last_success_at": "2026-12-09T11:54:00.460Z",
       "last_success_value": 91.7,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-08T21:21:30.471Z"
+      "last_attempted_at": "2026-12-09T11:54:00.460Z"
     },
     "gst_gross": {
       "last_failure_at": "2026-05-11T05:00:21.341Z",
@@ -466,13 +466,13 @@
       "last_attempted_at": "2026-12-09T00:42:13.044Z"
     },
     "vlcc_tanker_rates": {
-      "last_failure_at": "2026-12-08T21:19:19.364Z",
+      "last_failure_at": "2026-12-09T11:49:58.775Z",
       "last_failure_reason": "tiered: all 1 tiers failed · llm:google_news_llm_v1: google_news_llm: 12 items, none passed filters",
-      "consecutive_failures": 526,
+      "consecutive_failures": 527,
       "status": "red",
       "last_success_at": "2026-07-17T04:58:25.551Z",
       "last_success_value": 1939,
-      "last_attempted_at": "2026-12-08T21:19:19.364Z"
+      "last_attempted_at": "2026-12-09T11:49:58.775Z"
     },
     "fx_reserves": {
       "last_failure_at": "2026-05-14T11:31:00.916Z",
@@ -511,20 +511,20 @@
       "last_success_value": 0.79
     },
     "baltic_dirty_tanker": {
-      "last_attempted_at": "2026-12-08T21:19:19.055Z",
+      "last_attempted_at": "2026-12-09T11:49:58.461Z",
       "last_success_at": "2026-08-20T09:43:04.410Z",
       "last_success_value": 2631,
-      "consecutive_failures": 391,
+      "consecutive_failures": 392,
       "status": "red",
-      "last_failure_at": "2026-12-08T21:19:19.055Z",
+      "last_failure_at": "2026-12-09T11:49:58.461Z",
       "last_failure_reason": "tiered: all 2 tiers failed · json_api:hormuz_bdti_v1: BDTI marked stale by source (ageDays 120) | llm:google_news_llm_v1: No google_news_llm config for baltic_dirty_tanker"
     },
     "gift_nifty": {
-      "last_attempted_at": "2026-12-08T21:19:56.468Z",
-      "last_success_at": "2026-12-05T12:28:59.132Z",
-      "last_success_value": 25745,
-      "consecutive_failures": 13,
-      "status": "red",
+      "last_attempted_at": "2026-12-09T11:51:53.191Z",
+      "last_success_at": "2026-12-09T11:51:53.191Z",
+      "last_success_value": 26023.5,
+      "consecutive_failures": 0,
+      "status": "green",
       "last_failure_at": "2026-12-08T21:19:56.468Z",
       "last_failure_reason": "tiered: all 2 tiers failed · llm:google_news_llm_v1: gift_nifty: 4 candidates, none yielded value · https://news.google.com/rss/articles/CBMiigJBVV95cUxN | html_render:web_llm_v1: web_llm_v1: all 2 sources failed · https://www.moneycontrol."
     },
@@ -573,10 +573,10 @@
     }
   },
   "summary": {
-    "green": 48,
-    "amber": 3,
-    "red": 16,
+    "green": 50,
+    "amber": 2,
+    "red": 15,
     "total": 67
   },
-  "generated_at": "2026-12-09T00:42:16.198Z"
+  "generated_at": "2026-12-09T11:54:00.460Z"
 }
