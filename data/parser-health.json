@@ -529,26 +529,26 @@
       "last_failure_reason": "tiered: all 2 tiers failed · llm:google_news_llm_v1: gift_nifty: 2 candidates, none yielded value · https://news.google.com/rss/articles/CBMi-wFBVV95cUxN | html_render:web_llm_v1: web_llm_v1: all 2 sources failed · https://www.moneycontrol."
     },
     "net_sip_inflows": {
-      "last_attempted_at": "2026-12-12T18:59:41.744Z",
-      "last_success_at": "2026-12-12T18:59:41.744Z",
-      "last_success_value": 31965,
+      "last_attempted_at": "2026-12-12T19:56:00.084Z",
+      "last_success_at": "2026-12-12T19:56:00.084Z",
+      "last_success_value": 32160,
       "consecutive_failures": 0,
       "status": "green",
       "last_failure_at": "2026-12-10T00:09:43.114Z",
       "last_failure_reason": "tiered: all 2 tiers failed · llm:google_news_llm_v1: net_sip_inflows: 5 candidates, none yielded value · https://news.google.com/rss/articles/CBMi4gFBVV9 | rss:google_news_rss_v1: google_news_rss: 34 items, none matched · tried: SIP Inflows"
     },
     "mf_net_equity_flows": {
-      "last_attempted_at": "2026-12-12T18:59:43.929Z",
-      "last_success_at": "2026-12-12T18:59:43.929Z",
+      "last_attempted_at": "2026-12-12T19:56:01.904Z",
+      "last_success_at": "2026-12-12T19:56:01.904Z",
       "last_success_value": 6929.26,
       "consecutive_failures": 0,
       "status": "green"
     },
     "core_cpi": {
-      "last_attempted_at": "2026-12-12T19:00:06.831Z",
-      "last_failure_at": "2026-12-12T19:00:06.831Z",
-      "last_failure_reason": "tiered: all 2 tiers failed · rss:google_news_rss_v1: google_news_rss: 67 items, none matched · tried:  | llm:google_news_llm_v1: core_cpi: 5 candidates, none yielded value · https://news.google.com/rss/articles/CBMinAFBVV95cUxPRE",
-      "consecutive_failures": 21,
+      "last_attempted_at": "2026-12-12T19:56:01.906Z",
+      "last_failure_at": "2026-12-12T19:56:01.906Z",
+      "last_failure_reason": "tiered: all 2 tiers failed · rss:google_news_rss_v1: in cooldown | llm:google_news_llm_v1: in cooldown",
+      "consecutive_failures": 22,
       "status": "red",
       "last_success_at": "2026-11-27T13:05:36.458Z",
       "last_success_value": 2.9
@@ -578,5 +578,5 @@
     "red": 12,
     "total": 67
   },
-  "generated_at": "2026-12-12T19:00:08.905Z"
+  "generated_at": "2026-12-12T19:56:01.906Z"
 }
