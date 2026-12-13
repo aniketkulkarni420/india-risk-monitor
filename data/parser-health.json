@@ -1,11 +1,11 @@
 {
   "parsers": {
     "hormuz_throughput": {
-      "last_success_at": "2026-12-09T12:52:18.900Z",
-      "last_success_value": 3,
-      "consecutive_failures": 16,
-      "status": "red",
-      "last_attempted_at": "2026-12-13T05:41:53.089Z",
+      "last_success_at": "2026-12-13T13:42:08.918Z",
+      "last_success_value": 2,
+      "consecutive_failures": 0,
+      "status": "green",
+      "last_attempted_at": "2026-12-13T13:42:08.918Z",
       "last_failure_at": "2026-12-13T05:41:53.089Z",
       "last_failure_reason": "tiered: all 4 tiers failed · llm:google_news_llm_v1: in cooldown | html_scrape:hormuz_multitracker_v1: in cooldown | html_scrape:hormuz_v1: in cooldown"
     },
@@ -19,29 +19,29 @@
       "last_failure_reason": "tiered: all 3 tiers failed · html_scrape:tradingeconomics_v1: https://tradingeconomics.com/commodity/baltic → 405 | json_api:dbnomics_v1: No dbnomics config for baltic_dry_index | llm:google_news_llm_v1: google_news_llm: 27 items, none pass"
     },
     "brent_crude": {
-      "last_success_at": "2026-12-13T05:41:53.732Z",
+      "last_success_at": "2026-12-13T13:42:09.998Z",
       "last_success_value": 101.36,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-13T05:41:53.732Z",
+      "last_attempted_at": "2026-12-13T13:42:09.998Z",
       "last_failure_at": "2026-12-09T17:18:05.703Z",
       "last_failure_reason": "tiered: all 1 tiers failed · json_api:hormuz_watch_v1: in cooldown"
     },
     "gold_usd": {
-      "last_success_at": "2026-12-13T05:41:53.761Z",
+      "last_success_at": "2026-12-13T13:42:10.104Z",
       "last_success_value": 3725.94,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-13T05:41:53.761Z",
+      "last_attempted_at": "2026-12-13T13:42:10.104Z",
       "last_failure_at": "2026-10-08T10:52:07.321Z",
       "last_failure_reason": "tiered: all 3 tiers failed · json_api:public_gold_v1: https://tradingeconomics.com/commodity/gold: pattern not matched (selector tuning needed) | json_api:dbnomics_v1: No dbnomics config for gold_usd | llm:google_news_llm_v1: No google_news"
     },
     "dxy": {
-      "last_success_at": "2026-12-13T05:41:53.779Z",
+      "last_success_at": "2026-12-13T13:42:10.124Z",
       "last_success_value": 105.496,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-13T05:41:53.779Z",
+      "last_attempted_at": "2026-12-13T13:42:10.124Z",
       "last_failure_at": "2026-06-06T05:49:41.178Z",
       "last_failure_reason": "tiered: all 2 tiers failed · json_api:public_dxy_v1: https://tradingeconomics.com/united-states/currency → 405 | json_api:dbnomics_v1: No dbnomics config for dxy"
     },
@@ -50,9 +50,9 @@
       "last_failure_reason": "tiered: all 2 tiers failed · rss:google_news_rss_v1: google_news_rss: 71 items, none matched · tried: India’s power consumption rises 11% to 136.54 billi | json_api:gridindia_v1: fetch failed",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-13T05:41:54.343Z",
+      "last_success_at": "2026-12-13T13:42:10.539Z",
       "last_success_value": 240,
-      "last_attempted_at": "2026-12-13T05:41:54.343Z"
+      "last_attempted_at": "2026-12-13T13:42:10.539Z"
     },
     "fii_equity_daily": {
       "last_success_at": "2026-12-13T05:44:24.823Z",
@@ -220,11 +220,11 @@
       "last_attempted_at": "2026-06-11T11:58:11.498Z"
     },
     "india_crude_basket": {
-      "last_success_at": "2026-12-13T05:44:24.348Z",
+      "last_success_at": "2026-12-13T13:46:12.328Z",
       "last_success_value": 91.7,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-13T05:44:24.348Z"
+      "last_attempted_at": "2026-12-13T13:46:12.328Z"
     },
     "gst_gross": {
       "last_failure_at": "2026-05-11T05:00:21.341Z",
@@ -466,13 +466,13 @@
       "last_attempted_at": "2026-12-13T05:46:06.252Z"
     },
     "vlcc_tanker_rates": {
-      "last_failure_at": "2026-12-13T05:41:53.091Z",
-      "last_failure_reason": "tiered: all 1 tiers failed · llm:google_news_llm_v1: in cooldown",
-      "consecutive_failures": 544,
+      "last_failure_at": "2026-12-13T13:42:09.406Z",
+      "last_failure_reason": "tiered: all 1 tiers failed · llm:google_news_llm_v1: google_news_llm: 10 items, none passed filters",
+      "consecutive_failures": 545,
       "status": "red",
       "last_success_at": "2026-07-17T04:58:25.551Z",
       "last_success_value": 1939,
-      "last_attempted_at": "2026-12-13T05:41:53.091Z"
+      "last_attempted_at": "2026-12-13T13:42:09.406Z"
     },
     "fx_reserves": {
       "last_failure_at": "2026-05-14T11:31:00.916Z",
@@ -511,21 +511,21 @@
       "last_success_value": 0.79
     },
     "baltic_dirty_tanker": {
-      "last_attempted_at": "2026-12-13T05:41:53.090Z",
+      "last_attempted_at": "2026-12-13T13:42:09.130Z",
       "last_success_at": "2026-08-20T09:43:04.410Z",
       "last_success_value": 2631,
-      "consecutive_failures": 409,
+      "consecutive_failures": 410,
       "status": "red",
-      "last_failure_at": "2026-12-13T05:41:53.090Z",
-      "last_failure_reason": "tiered: all 2 tiers failed · json_api:hormuz_bdti_v1: in cooldown | llm:google_news_llm_v1: in cooldown"
+      "last_failure_at": "2026-12-13T13:42:09.130Z",
+      "last_failure_reason": "tiered: all 2 tiers failed · json_api:hormuz_bdti_v1: BDTI marked stale by source (ageDays 124) | llm:google_news_llm_v1: No google_news_llm config for baltic_dirty_tanker"
     },
     "gift_nifty": {
-      "last_attempted_at": "2026-12-13T05:42:17.842Z",
+      "last_attempted_at": "2026-12-13T13:44:00.015Z",
       "last_success_at": "2026-12-13T01:05:28.362Z",
       "last_success_value": 25635.5,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "status": "amber",
-      "last_failure_at": "2026-12-13T05:42:17.842Z",
+      "last_failure_at": "2026-12-13T13:44:00.015Z",
       "last_failure_reason": "tiered: all 2 tiers failed · llm:google_news_llm_v1: google_news_llm: 100 items, none passed filters | html_render:web_llm_v1: web_llm_v1: all 2 sources failed · https://www.moneycontrol.com/indian-indices/gift-nifty-141.h: All"
     },
     "net_sip_inflows": {
@@ -573,10 +573,10 @@
     }
   },
   "summary": {
-    "green": 49,
+    "green": 50,
     "amber": 6,
-    "red": 12,
+    "red": 11,
     "total": 67
   },
-  "generated_at": "2026-12-13T05:48:34.971Z"
+  "generated_at": "2026-12-13T13:46:12.328Z"
 }
