@@ -172,9 +172,9 @@
       "last_failure_reason": "tiered: all 2 tiers failed · html_scrape:rbi_mmo_daily_v1: rbi_mmo_daily_v1: 2 URLs failed · https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64 | llm:google_news_llm_v1: wacr_repo_spread: 5 candidates, none yielded value · h",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-15T11:24:27.949Z",
+      "last_success_at": "2026-12-16T03:04:49.125Z",
       "last_success_value": 34,
-      "last_attempted_at": "2026-12-15T11:24:27.949Z"
+      "last_attempted_at": "2026-12-16T03:04:49.125Z"
     },
     "inr_usd": {
       "last_success_at": "2026-12-15T11:24:28.071Z",
@@ -220,11 +220,11 @@
       "last_attempted_at": "2026-06-11T11:58:11.498Z"
     },
     "india_crude_basket": {
-      "last_success_at": "2026-12-15T21:06:49.403Z",
+      "last_success_at": "2026-12-16T03:11:49.659Z",
       "last_success_value": 91.7,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-15T21:06:49.403Z"
+      "last_attempted_at": "2026-12-16T03:11:49.659Z"
     },
     "gst_gross": {
       "last_failure_at": "2026-05-11T05:00:21.341Z",
@@ -290,22 +290,22 @@
       "last_attempted_at": "2026-06-11T12:00:26.546Z"
     },
     "pol_demand": {
-      "last_failure_at": "2026-12-15T03:59:24.969Z",
+      "last_failure_at": "2026-12-16T03:05:52.782Z",
       "last_failure_reason": "ppac_v1: PT_Consumption PDF link not found on index",
-      "consecutive_failures": 297,
+      "consecutive_failures": 298,
       "status": "red",
       "last_success_at": "2026-06-16T14:30:11.738Z",
       "last_success_value": 19.47,
-      "last_attempted_at": "2026-12-15T03:59:24.969Z"
+      "last_attempted_at": "2026-12-16T03:05:52.782Z"
     },
     "air_pax": {
       "last_failure_at": "2026-08-09T09:53:12.206Z",
       "last_failure_reason": "tiered: all 2 tiers failed · press_release:dgca_v1: air_pax: all sources failed [https://www.business-standard.com/topic/domestic-air-passenger-traffic: | llm:google_news_llm_v1: air_pax: 4 candidates, none yielded value · https://news.goog",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-15T03:59:25.618Z",
+      "last_success_at": "2026-12-16T03:05:53.562Z",
       "last_success_value": 132.67,
-      "last_attempted_at": "2026-12-15T03:59:25.618Z"
+      "last_attempted_at": "2026-12-16T03:05:53.562Z"
     },
     "iip_growth": {
       "last_success_at": "2026-12-14T05:19:07.057Z",
@@ -338,13 +338,13 @@
       "last_attempted_at": "2026-06-11T12:00:34.465Z"
     },
     "cement_dispatches": {
-      "last_failure_at": "2026-12-15T04:01:52.226Z",
-      "last_failure_reason": "tiered: all 4 tiers failed · pdf:eaindustry_ieci_v1: fetch failed | rss:publisher_rss_v1: publisher_rss_v1: 5 articles tried · https://www.business-standard.com/companies/news/ultratech-c: A | llm:google_news_llm_v1: google_news_llm: 40 ite",
-      "consecutive_failures": 68,
+      "last_failure_at": "2026-12-16T03:09:43.529Z",
+      "last_failure_reason": "tiered: all 4 tiers failed · pdf:eaindustry_ieci_v1: fetch failed | rss:publisher_rss_v1: publisher_rss_v1: 5 articles tried · https://www.business-standard.com/companies/news/typing-erro: A | llm:google_news_llm_v1: google_news_llm: 45 ite",
+      "consecutive_failures": 69,
       "status": "red",
       "last_success_at": "2026-10-27T15:27:10.265Z",
       "last_success_value": 40.7,
-      "last_attempted_at": "2026-12-15T04:01:52.226Z"
+      "last_attempted_at": "2026-12-16T03:09:43.529Z"
     },
     "steel_consumption": {
       "last_success_at": "2026-12-14T05:19:25.460Z",
@@ -365,36 +365,36 @@
       "last_failure_reason": "eway_bills: 2 candidates, none yielded value · https://news.google.com/rss/articles/CBMitwFBVV95cUxQbTZHNFB: All LLM providers failed: groq: groq 404: {\"error\":{\"message\":\"The model `llama- | https://news.google.com/rss/articles/CBMiygFBVV9",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-15T04:00:04.610Z",
+      "last_success_at": "2026-12-16T03:08:31.044Z",
       "last_success_value": 128.6,
-      "last_attempted_at": "2026-12-15T04:00:04.610Z"
+      "last_attempted_at": "2026-12-16T03:08:31.044Z"
     },
     "fastag_toll": {
-      "last_failure_at": "2026-12-15T04:00:59.763Z",
+      "last_failure_at": "2026-12-16T03:08:48.827Z",
       "last_failure_reason": "tiered: all 3 tiers failed · xlsx:npci_rps_v1: NPCI RPS list API HTTP 403 | llm:google_news_llm_v1: fastag_toll: 6 candidates, none yielded value · https://news.google.com/rss/articles/CBMiwgNBVV95cUx | rss:google_news_rss_v1: google_news_r",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "status": "amber",
       "last_success_at": "2026-12-14T05:19:41.521Z",
       "last_success_value": 7874.72,
-      "last_attempted_at": "2026-12-15T04:00:59.763Z"
+      "last_attempted_at": "2026-12-16T03:08:48.827Z"
     },
     "rail_freight": {
       "last_failure_at": "2026-09-03T13:35:32.011Z",
       "last_failure_reason": "tiered: all 5 tiers failed · rss:google_news_rss_v1: google_news_rss: empty feed for \"Indian Railways freight loading million tonnes\" | llm:google_news_llm_v1: rail_freight: 6 candidates, none yielded value · https://news.google.com/rss/art",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-15T04:01:00.622Z",
+      "last_success_at": "2026-12-16T03:08:49.970Z",
       "last_success_value": 140.63,
-      "last_attempted_at": "2026-12-15T04:01:00.622Z"
+      "last_attempted_at": "2026-12-16T03:08:49.970Z"
     },
     "port_cargo": {
-      "last_failure_at": "2026-12-15T04:01:39.361Z",
-      "last_failure_reason": "tiered: all 3 tiers failed · llm:google_news_llm_v1: port_cargo: 6 candidates, none yielded value · https://news.google.com/rss/articles/CBMimAFBVV95cUxP | rss:publisher_rss_v1: publisher_rss_v1: 2 articles tried · https://www.maritimegatew",
-      "consecutive_failures": 59,
+      "last_failure_at": "2026-12-16T03:09:32.265Z",
+      "last_failure_reason": "tiered: all 3 tiers failed · llm:google_news_llm_v1: port_cargo: 6 candidates, none yielded value · https://news.google.com/rss/articles/CBMiaEFVX3lxTE1h | rss:publisher_rss_v1: publisher_rss_v1: 4 articles tried · https://www.maritimegatew",
+      "consecutive_failures": 60,
       "status": "red",
       "last_success_at": "2026-11-01T12:01:30.138Z",
       "last_success_value": 69.83,
-      "last_attempted_at": "2026-12-15T04:01:39.361Z"
+      "last_attempted_at": "2026-12-16T03:09:32.265Z"
     },
     "fiscal_deficit_pct": {
       "last_success_at": "2026-12-14T05:20:29.939Z",
@@ -448,22 +448,22 @@
       "last_attempted_at": "2026-06-11T12:00:35.421Z"
     },
     "block_deals_notional": {
-      "last_failure_at": "2026-12-15T10:16:59.252Z",
+      "last_failure_at": "2026-12-16T03:12:30.370Z",
       "last_failure_reason": "tiered: all 4 tiers failed · json_api:nse_api_v1: nse_api_v1: block_deals_notional — no extractable value from https://www.nseindia.com/api/block-deal | llm:google_news_llm_v1: block_deals_notional: 5 candidates, none yielded value · https:",
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "status": "red",
       "last_success_at": "2026-12-14T05:16:31.180Z",
       "last_success_value": 252.5,
-      "last_attempted_at": "2026-12-15T10:16:59.252Z"
+      "last_attempted_at": "2026-12-16T03:12:30.370Z"
     },
     "fpi_debt_flows": {
       "last_failure_at": "2026-11-27T16:59:43.955Z",
       "last_failure_reason": "tiered: all 4 tiers failed · html_render:playwright_render_v1: fpi_debt_flows: playwright failed [https://www.fpi.nsdl.co.in/web/Reports/Yearwise.aspx: page.goto:  | llm:google_news_llm_v1: google_news_llm: 1 items, none passed filters | ht",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-15T11:24:24.780Z",
+      "last_success_at": "2026-12-16T03:13:50.017Z",
       "last_success_value": 1,
-      "last_attempted_at": "2026-12-15T11:24:24.780Z"
+      "last_attempted_at": "2026-12-16T03:13:50.017Z"
     },
     "vlcc_tanker_rates": {
       "last_failure_at": "2026-12-15T21:04:36.932Z",
@@ -578,5 +578,5 @@
     "red": 17,
     "total": 67
   },
-  "generated_at": "2026-12-15T21:06:49.403Z"
+  "generated_at": "2026-12-16T03:13:50.017Z"
 }
