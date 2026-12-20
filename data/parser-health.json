@@ -554,17 +554,17 @@
       "last_success_value": 2.9
     },
     "eight_core_industries": {
-      "last_attempted_at": "2026-12-19T18:47:00.383Z",
+      "last_attempted_at": "2026-12-20T10:21:23.187Z",
       "last_success_at": "2026-07-20T07:42:55.592Z",
       "last_success_value": 0.5,
-      "consecutive_failures": 174,
+      "consecutive_failures": 175,
       "status": "red",
-      "last_failure_at": "2026-12-19T18:47:00.383Z",
-      "last_failure_reason": "tiered: all 3 tiers failed · xlsx:ici_xlsx_v1: in cooldown | rss:pib_rss_v1: in cooldown | llm:google_news_llm_v1: in cooldown"
+      "last_failure_at": "2026-12-20T10:21:23.187Z",
+      "last_failure_reason": "tiered: all 3 tiers failed · xlsx:ici_xlsx_v1: fetch failed | rss:pib_rss_v1: No pib_rss config for eight_core_industries | llm:google_news_llm_v1: No google_news_llm config for eight_core_industries"
     },
     "epfo_payrolls": {
-      "last_attempted_at": "2026-12-19T18:47:00.832Z",
-      "last_success_at": "2026-12-19T18:47:00.832Z",
+      "last_attempted_at": "2026-12-20T10:21:23.717Z",
+      "last_success_at": "2026-12-20T10:21:23.717Z",
       "last_success_value": 16.02,
       "consecutive_failures": 0,
       "status": "green",
@@ -578,5 +578,5 @@
     "red": 18,
     "total": 67
   },
-  "generated_at": "2026-12-20T07:29:55.508Z"
+  "generated_at": "2026-12-20T10:21:23.717Z"
 }
