@@ -143,52 +143,52 @@
       "last_failure_reason": "tiered: all 2 tiers failed · csv_download:nse_vix_v1: NSE allIndices → 403 | html_scrape:tradingeconomics_v1: No TE extractor mapped for india_vix"
     },
     "gsec_curve": {
-      "last_success_at": "2026-12-20T18:48:44.398Z",
-      "last_success_value": 7.24,
+      "last_success_at": "2026-12-21T21:48:19.611Z",
+      "last_success_value": 7.22,
       "consecutive_failures": 0,
       "status": "green",
       "last_failure_at": "2026-07-01T16:07:41.069Z",
       "last_failure_reason": "tiered: all 2 tiers failed · html_scrape:tradingeconomics_v1: https://tradingeconomics.com/india/government-bond-yield → 405 | llm:google_news_llm_v1: google_news_llm: 100 items, none passed filters",
-      "last_attempted_at": "2026-12-20T18:48:44.398Z"
+      "last_attempted_at": "2026-12-21T21:48:19.611Z"
     },
     "real_10y_yield": {
-      "last_success_at": "2026-12-20T18:48:44.402Z",
-      "last_success_value": 1.07,
+      "last_success_at": "2026-12-21T21:48:19.618Z",
+      "last_success_value": 1.05,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-20T18:48:44.402Z"
+      "last_attempted_at": "2026-12-21T21:48:19.618Z"
     },
     "banking_liquidity": {
-      "last_success_at": "2026-12-20T18:48:44.667Z",
+      "last_success_at": "2026-12-21T21:48:19.798Z",
       "last_success_value": 337664.75,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-20T18:48:44.667Z",
+      "last_attempted_at": "2026-12-21T21:48:19.798Z",
       "last_failure_at": "2026-07-01T16:07:41.096Z",
       "last_failure_reason": "tiered: all 3 tiers failed · json_api:rbi_mmo_v1: https://tradingeconomics.com/india/money-supply-m3 → 405 | json_api:dbnomics_v1: No dbnomics config for banking_liquidity | html_scrape:tradingeconomics_v1: https://tradingeconomics.com/indi"
     },
     "wacr_repo_spread": {
-      "last_failure_at": "2026-12-07T14:05:53.145Z",
+      "last_failure_at": "2026-12-21T21:48:30.855Z",
       "last_failure_reason": "tiered: all 2 tiers failed · html_scrape:rbi_mmo_daily_v1: rbi_mmo_daily_v1: 2 URLs failed · https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64 | llm:google_news_llm_v1: wacr_repo_spread: 5 candidates, none yielded value · h",
-      "consecutive_failures": 0,
-      "status": "green",
+      "consecutive_failures": 1,
+      "status": "amber",
       "last_success_at": "2026-12-20T18:48:46.475Z",
       "last_success_value": 61,
-      "last_attempted_at": "2026-12-20T18:48:46.475Z"
+      "last_attempted_at": "2026-12-21T21:48:30.855Z"
     },
     "inr_usd": {
-      "last_success_at": "2026-12-20T18:48:46.498Z",
-      "last_success_value": 92.519,
+      "last_success_at": "2026-12-21T21:48:30.898Z",
+      "last_success_value": 92.419,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-20T18:48:46.498Z"
+      "last_attempted_at": "2026-12-21T21:48:30.898Z"
     },
     "ind_us_10y_spread": {
-      "last_success_at": "2026-12-20T18:48:46.581Z",
-      "last_success_value": 226,
+      "last_success_at": "2026-12-21T21:48:30.980Z",
+      "last_success_value": 221,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-20T18:48:46.581Z",
+      "last_attempted_at": "2026-12-21T21:48:30.980Z",
       "last_failure_at": "2026-09-29T15:42:49.990Z",
       "last_failure_reason": "OLD DATA rejected: as_of 2026-09-03 is 26d old (> 7d allowance for Daily) — refusing to verify stale release"
     },
@@ -461,9 +461,9 @@
       "last_failure_reason": "tiered: all 4 tiers failed · html_render:playwright_render_v1: fpi_debt_flows: playwright failed [https://www.fpi.nsdl.co.in/web/Reports/Yearwise.aspx: page.goto:  | llm:google_news_llm_v1: in cooldown | html_render:moneycontrol_v1: in cool",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-20T18:48:44.214Z",
+      "last_success_at": "2026-12-21T21:48:19.427Z",
       "last_success_value": 1,
-      "last_attempted_at": "2026-12-20T18:48:44.214Z"
+      "last_attempted_at": "2026-12-21T21:48:19.427Z"
     },
     "vlcc_tanker_rates": {
       "last_failure_at": "2026-12-21T08:20:48.243Z",
@@ -573,10 +573,10 @@
     }
   },
   "summary": {
-    "green": 49,
-    "amber": 1,
+    "green": 48,
+    "amber": 2,
     "red": 17,
     "total": 67
   },
-  "generated_at": "2026-12-21T21:13:07.501Z"
+  "generated_at": "2026-12-21T21:48:30.980Z"
 }
