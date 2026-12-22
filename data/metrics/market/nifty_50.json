@@ -4,16 +4,15 @@
   "display_subtitle": "NSE benchmark index",
   "section": "market",
   "sub_cluster": "equity",
-  "value": 25562.55,
+  "value": 25465.2,
   "unit": "Index",
   "value_format": "decimal_2",
-  "as_of": "2026-12-21T21:06:40.632Z",
+  "as_of": "2026-12-22T16:41:11.325Z",
   "as_of_period": "live",
-  "mom_pct": 0.84,
-  "yoy_pct": -2.33,
+  "mom_pct": 0.46,
+  "yoy_pct": -2.72,
   "vs_5y_avg_pct": 41.6,
   "sparkline_12m": [
-    25779.1,
     25666.7,
     25660.25,
     25660.25,
@@ -24,10 +23,11 @@
     25728.55,
     25728.55,
     25562.55,
-    25562.55
+    25562.55,
+    25465.2
   ],
   "baseline_30d": 22730,
-  "deviation_from_baseline_pct": 12.5,
+  "deviation_from_baseline_pct": 12,
   "status": "med",
   "shock_eligible": true,
   "shock_rule": "intraday move > 3% OR drawdown > 8% from rolling 60d high",
@@ -56,7 +56,7 @@
     }
   ],
   "verification_state": "verified",
-  "last_verified_at": "2026-12-21T21:06:40.639Z",
+  "last_verified_at": "2026-12-22T16:41:11.331Z",
   "why_it_matters": "The headline equity index. A market risk dashboard without Nifty is incomplete; the level + drawdown vs rolling high contextualise every other risk signal.",
   "formula": null,
   "trigger_thresholds": [
@@ -78,6 +78,6 @@
   ],
   "notes": "Live during market hours; we publish 15:30 IST close as canonical. 1D/1M/YTD percentages computed at fetch time.",
   "data_origin": "live",
-  "last_live_fetch_at": "2026-12-21T21:06:40.639Z",
+  "last_live_fetch_at": "2026-12-22T16:41:11.331Z",
   "_source_count_actual": 1
 }
