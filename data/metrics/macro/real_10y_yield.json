@@ -13,7 +13,6 @@
   "yoy_pct": -0.95,
   "vs_5y_avg_pct": 24.1,
   "sparkline_12m": [
-    1.03,
     1.07,
     1.07,
     1.06,
@@ -24,6 +23,7 @@
     1.07,
     1.05,
     1.05,
+    1.12,
     1.12
   ],
   "status": "med",
@@ -44,7 +44,7 @@
     }
   ],
   "verification_state": "verified",
-  "last_verified_at": "2026-12-22T16:42:49.166Z",
+  "last_verified_at": "2026-12-22T20:00:25.567Z",
   "why_it_matters": "Real yield is what fund managers actually price off — nominal yield minus inflation. Currently elevated (~3.6%) — attractive carry, supports debt FPI inflows.",
   "formula": "gsec_curve_10y - cpi_inflation_yoy. Updates daily on G-sec close; re-pegs monthly when CPI prints.",
   "linked_metrics": [
@@ -54,7 +54,7 @@
     "fpi_debt_flows"
   ],
   "data_origin": "live",
-  "last_live_fetch_at": "2026-12-22T16:42:49.166Z",
+  "last_live_fetch_at": "2026-12-22T20:00:25.567Z",
   "_source_count_actual": 2,
   "_history_state": "accruing"
 }
