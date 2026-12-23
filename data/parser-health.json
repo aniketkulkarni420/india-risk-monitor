@@ -143,27 +143,27 @@
       "last_failure_reason": "tiered: all 2 tiers failed · csv_download:nse_vix_v1: NSE allIndices → 403 | html_scrape:tradingeconomics_v1: No TE extractor mapped for india_vix"
     },
     "gsec_curve": {
-      "last_success_at": "2026-12-23T16:34:10.161Z",
-      "last_success_value": 7.25,
+      "last_success_at": "2026-12-23T19:41:43.667Z",
+      "last_success_value": 7.26,
       "consecutive_failures": 0,
       "status": "green",
       "last_failure_at": "2026-07-01T16:07:41.069Z",
       "last_failure_reason": "tiered: all 2 tiers failed · html_scrape:tradingeconomics_v1: https://tradingeconomics.com/india/government-bond-yield → 405 | llm:google_news_llm_v1: google_news_llm: 100 items, none passed filters",
-      "last_attempted_at": "2026-12-23T16:34:10.161Z"
+      "last_attempted_at": "2026-12-23T19:41:43.667Z"
     },
     "real_10y_yield": {
-      "last_success_at": "2026-12-23T16:34:10.166Z",
-      "last_success_value": 1.08,
+      "last_success_at": "2026-12-23T19:41:43.673Z",
+      "last_success_value": 1.09,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-23T16:34:10.166Z"
+      "last_attempted_at": "2026-12-23T19:41:43.673Z"
     },
     "banking_liquidity": {
-      "last_success_at": "2026-12-23T16:34:10.370Z",
+      "last_success_at": "2026-12-23T19:41:43.868Z",
       "last_success_value": 339240.24,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-23T16:34:10.370Z",
+      "last_attempted_at": "2026-12-23T19:41:43.868Z",
       "last_failure_at": "2026-07-01T16:07:41.096Z",
       "last_failure_reason": "tiered: all 3 tiers failed · json_api:rbi_mmo_v1: https://tradingeconomics.com/india/money-supply-m3 → 405 | json_api:dbnomics_v1: No dbnomics config for banking_liquidity | html_scrape:tradingeconomics_v1: https://tradingeconomics.com/indi"
     },
@@ -172,23 +172,23 @@
       "last_failure_reason": "tiered: all 2 tiers failed · html_scrape:rbi_mmo_daily_v1: rbi_mmo_daily_v1: 2 URLs failed · https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64 | llm:google_news_llm_v1: in cooldown",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-23T16:34:12.586Z",
+      "last_success_at": "2026-12-23T19:41:45.682Z",
       "last_success_value": 57,
-      "last_attempted_at": "2026-12-23T16:34:12.586Z"
+      "last_attempted_at": "2026-12-23T19:41:45.682Z"
     },
     "inr_usd": {
-      "last_success_at": "2026-12-23T16:34:12.635Z",
-      "last_success_value": 92.765,
+      "last_success_at": "2026-12-23T19:41:45.704Z",
+      "last_success_value": 92.773,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-23T16:34:12.635Z"
+      "last_attempted_at": "2026-12-23T19:41:45.704Z"
     },
     "ind_us_10y_spread": {
-      "last_success_at": "2026-12-23T16:34:12.769Z",
-      "last_success_value": 222,
+      "last_success_at": "2026-12-23T19:41:45.766Z",
+      "last_success_value": 223,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-23T16:34:12.769Z",
+      "last_attempted_at": "2026-12-23T19:41:45.766Z",
       "last_failure_at": "2026-09-29T15:42:49.990Z",
       "last_failure_reason": "OLD DATA rejected: as_of 2026-09-03 is 26d old (> 7d allowance for Daily) — refusing to verify stale release"
     },
@@ -461,9 +461,9 @@
       "last_failure_reason": "tiered: all 4 tiers failed · html_render:playwright_render_v1: fpi_debt_flows: playwright failed [https://www.fpi.nsdl.co.in/web/Reports/Yearwise.aspx: page.goto:  | llm:google_news_llm_v1: fpi_debt_flows: 1 candidates, none yielded value ·",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-23T16:34:10.005Z",
+      "last_success_at": "2026-12-23T19:41:43.470Z",
       "last_success_value": 1,
-      "last_attempted_at": "2026-12-23T16:34:10.005Z"
+      "last_attempted_at": "2026-12-23T19:41:43.470Z"
     },
     "vlcc_tanker_rates": {
       "last_failure_at": "2026-12-23T16:29:29.428Z",
@@ -578,5 +578,5 @@
     "red": 16,
     "total": 67
   },
-  "generated_at": "2026-12-23T19:03:02.705Z"
+  "generated_at": "2026-12-23T19:41:45.766Z"
 }
