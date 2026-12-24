@@ -143,27 +143,27 @@
       "last_failure_reason": "tiered: all 2 tiers failed · csv_download:nse_vix_v1: NSE allIndices → 403 | html_scrape:tradingeconomics_v1: No TE extractor mapped for india_vix"
     },
     "gsec_curve": {
-      "last_success_at": "2026-12-24T19:39:36.506Z",
+      "last_success_at": "2026-12-24T19:58:23.469Z",
       "last_success_value": 7.25,
       "consecutive_failures": 0,
       "status": "green",
       "last_failure_at": "2026-07-01T16:07:41.069Z",
       "last_failure_reason": "tiered: all 2 tiers failed · html_scrape:tradingeconomics_v1: https://tradingeconomics.com/india/government-bond-yield → 405 | llm:google_news_llm_v1: google_news_llm: 100 items, none passed filters",
-      "last_attempted_at": "2026-12-24T19:39:36.506Z"
+      "last_attempted_at": "2026-12-24T19:58:23.469Z"
     },
     "real_10y_yield": {
-      "last_success_at": "2026-12-24T19:39:36.512Z",
+      "last_success_at": "2026-12-24T19:58:23.474Z",
       "last_success_value": 1.08,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-24T19:39:36.512Z"
+      "last_attempted_at": "2026-12-24T19:58:23.474Z"
     },
     "banking_liquidity": {
-      "last_success_at": "2026-12-24T19:39:36.691Z",
+      "last_success_at": "2026-12-24T19:58:23.639Z",
       "last_success_value": 339240.24,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-24T19:39:36.691Z",
+      "last_attempted_at": "2026-12-24T19:58:23.639Z",
       "last_failure_at": "2026-07-01T16:07:41.096Z",
       "last_failure_reason": "tiered: all 3 tiers failed · json_api:rbi_mmo_v1: https://tradingeconomics.com/india/money-supply-m3 → 405 | json_api:dbnomics_v1: No dbnomics config for banking_liquidity | html_scrape:tradingeconomics_v1: https://tradingeconomics.com/indi"
     },
@@ -172,23 +172,23 @@
       "last_failure_reason": "tiered: all 2 tiers failed · html_scrape:rbi_mmo_daily_v1: rbi_mmo_daily_v1: 2 URLs failed · https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64 | llm:google_news_llm_v1: in cooldown",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-24T19:39:38.715Z",
+      "last_success_at": "2026-12-24T19:58:25.453Z",
       "last_success_value": 65,
-      "last_attempted_at": "2026-12-24T19:39:38.715Z"
+      "last_attempted_at": "2026-12-24T19:58:25.453Z"
     },
     "inr_usd": {
-      "last_success_at": "2026-12-24T19:39:38.776Z",
-      "last_success_value": 92.846,
+      "last_success_at": "2026-12-24T19:58:25.503Z",
+      "last_success_value": 92.845,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-24T19:39:38.776Z"
+      "last_attempted_at": "2026-12-24T19:58:25.503Z"
     },
     "ind_us_10y_spread": {
-      "last_success_at": "2026-12-24T19:39:38.995Z",
+      "last_success_at": "2026-12-24T19:58:25.608Z",
       "last_success_value": 222,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-24T19:39:38.995Z",
+      "last_attempted_at": "2026-12-24T19:58:25.608Z",
       "last_failure_at": "2026-09-29T15:42:49.990Z",
       "last_failure_reason": "OLD DATA rejected: as_of 2026-09-03 is 26d old (> 7d allowance for Daily) — refusing to verify stale release"
     },
@@ -457,13 +457,13 @@
       "last_attempted_at": "2026-12-24T18:49:22.463Z"
     },
     "fpi_debt_flows": {
-      "last_failure_at": "2026-12-24T19:39:36.308Z",
-      "last_failure_reason": "tiered: all 4 tiers failed · html_render:playwright_render_v1: fpi_debt_flows: playwright failed [https://www.fpi.nsdl.co.in/web/Reports/Yearwise.aspx: regex no ma | llm:google_news_llm_v1: fpi_debt_flows: 1 candidates, none yielded value ·",
-      "consecutive_failures": 1,
+      "last_failure_at": "2026-12-24T19:58:23.265Z",
+      "last_failure_reason": "tiered: all 4 tiers failed · html_render:playwright_render_v1: fpi_debt_flows: playwright failed [https://www.fpi.nsdl.co.in/web/Reports/Yearwise.aspx: regex no ma | llm:google_news_llm_v1: in cooldown | html_render:moneycontrol_v1: in cool",
+      "consecutive_failures": 2,
       "status": "amber",
       "last_success_at": "2026-12-23T20:01:53.862Z",
       "last_success_value": 1,
-      "last_attempted_at": "2026-12-24T19:39:36.308Z"
+      "last_attempted_at": "2026-12-24T19:58:23.265Z"
     },
     "vlcc_tanker_rates": {
       "last_failure_at": "2026-12-24T08:06:58.332Z",
@@ -578,5 +578,5 @@
     "red": 16,
     "total": 67
   },
-  "generated_at": "2026-12-24T19:39:38.995Z"
+  "generated_at": "2026-12-24T19:58:25.608Z"
 }
