@@ -193,20 +193,20 @@
       "last_failure_reason": "OLD DATA rejected: as_of 2026-09-03 is 26d old (> 7d allowance for Daily) — refusing to verify stale release"
     },
     "high_yield_credit_spread": {
-      "last_success_at": "2026-12-23T16:34:13.952Z",
+      "last_success_at": "2026-12-25T15:33:01.159Z",
       "last_success_value": 125,
       "consecutive_failures": 0,
       "status": "green",
       "last_failure_at": "2026-05-14T11:31:00.945Z",
       "last_failure_reason": "tiered: all 2 tiers failed · html_scrape:crisil_v1: https://tradingeconomics.com/india/government-bond-yield: pattern not matched (selector tuning neede | llm:google_news_llm_v1: No google_news_llm config for high_yield_credit_spread",
-      "last_attempted_at": "2026-12-23T16:34:13.952Z"
+      "last_attempted_at": "2026-12-25T15:33:01.159Z"
     },
     "drewry_wci": {
-      "last_success_at": "2026-12-23T16:34:15.903Z",
+      "last_success_at": "2026-12-25T15:33:02.406Z",
       "last_success_value": 4609,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-23T16:34:15.903Z",
+      "last_attempted_at": "2026-12-25T15:33:02.406Z",
       "last_failure_at": "2026-12-16T04:26:06.381Z",
       "last_failure_reason": "tiered: all 2 tiers failed · html_scrape:drewry_v1: https://www.drewry.co.uk/world-container-index-assessed-by-drewry → 429 | llm:google_news_llm_v1: drewry_wci: 4 candidates, none yielded value · https://news.google.com/rss/articles/CBMiqg"
     },
@@ -479,18 +479,18 @@
       "last_failure_reason": "tiered: all 2 tiers failed · json_api:rbi_wss_v1: not registered | json_api:dbnomics_v1: No dbnomics config for fx_reserves",
       "consecutive_failures": 0,
       "status": "green",
-      "last_success_at": "2026-12-23T16:34:13.947Z",
-      "last_success_value": 702,
-      "last_attempted_at": "2026-12-23T16:34:13.947Z"
+      "last_success_at": "2026-12-25T15:33:00.992Z",
+      "last_success_value": 700.9,
+      "last_attempted_at": "2026-12-25T15:33:00.992Z"
     },
     "reservoir_levels": {
-      "last_failure_at": "2026-12-23T16:34:29.134Z",
+      "last_failure_at": "2026-12-25T15:33:09.850Z",
       "last_failure_reason": "tiered: all 1 tiers failed · llm:google_news_llm_v1: reservoir_levels: 2 candidates, none yielded value · https://news.google.com/rss/articles/CBMiqwFBVV",
-      "consecutive_failures": 11,
+      "consecutive_failures": 12,
       "status": "red",
       "last_success_at": "2026-12-13T01:10:18.067Z",
       "last_success_value": 57,
-      "last_attempted_at": "2026-12-23T16:34:29.134Z"
+      "last_attempted_at": "2026-12-25T15:33:09.850Z"
     },
     "fii_index_fut_positioning": {
       "last_attempted_at": "2026-12-24T18:49:22.025Z",
@@ -578,5 +578,5 @@
     "red": 16,
     "total": 67
   },
-  "generated_at": "2026-12-25T14:23:27.531Z"
+  "generated_at": "2026-12-25T15:33:09.850Z"
 }
