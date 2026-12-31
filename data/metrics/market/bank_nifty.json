@@ -4,16 +4,15 @@
   "display_subtitle": "NSE banking index",
   "section": "market",
   "sub_cluster": "equity",
-  "value": 62653.45,
+  "value": 62959.55,
   "unit": "Index",
   "value_format": "decimal_2",
-  "as_of": "2026-12-30T19:38:11.384Z",
+  "as_of": "2026-12-31T17:10:33.762Z",
   "as_of_period": "live",
-  "mom_pct": -3.29,
-  "yoy_pct": 5.16,
+  "mom_pct": -0.52,
+  "yoy_pct": 5.44,
   "vs_5y_avg_pct": 38.4,
   "sparkline_12m": [
-    62977.1,
     62977.1,
     62977.1,
     62977.1,
@@ -24,10 +23,11 @@
     62849.75,
     62849.75,
     62653.45,
-    62653.45
+    62653.45,
+    62959.55
   ],
   "baseline_30d": 49000,
-  "deviation_from_baseline_pct": 27.9,
+  "deviation_from_baseline_pct": 28.5,
   "status": "med",
   "shock_eligible": true,
   "shock_rule": "drawdown > 10% from rolling 60d high",
@@ -66,7 +66,7 @@
     }
   ],
   "verification_state": "verified",
-  "last_verified_at": "2026-12-30T19:38:11.387Z",
+  "last_verified_at": "2026-12-31T17:10:33.765Z",
   "why_it_matters": "Rate-sensitive lens. PSU + private bank composite. Moves on rate trajectory + credit growth + asset quality news.",
   "linked_metrics": [
     "nifty_50",
@@ -75,6 +75,6 @@
     "real_10y_yield"
   ],
   "data_origin": "live",
-  "last_live_fetch_at": "2026-12-30T19:38:11.387Z",
+  "last_live_fetch_at": "2026-12-31T17:10:33.765Z",
   "_source_count_actual": 1
 }
