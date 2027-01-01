@@ -2,20 +2,20 @@
   "day": "2027-01-01",
   "providers": {
     "groq": {
-      "calls": 12,
+      "calls": 16,
       "successes": 0,
-      "failures": 12,
+      "failures": 16,
       "success_rate": 0,
       "daily_limit": 14400,
       "headroom_pct": 99.9
     },
     "gemini": {
-      "calls": 23,
-      "successes": 2,
-      "failures": 21,
-      "success_rate": 0.087,
+      "calls": 27,
+      "successes": 4,
+      "failures": 23,
+      "success_rate": 0.148,
       "daily_limit": 1500,
-      "headroom_pct": 98.5
+      "headroom_pct": 98.2
     }
   }
 }
