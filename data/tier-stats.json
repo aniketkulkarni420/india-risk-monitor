@@ -72,11 +72,10 @@
   },
   "wacr_repo_spread": {
     "html_scrape:rbi_mmo_daily_v1": {
-      "attempts": 572,
+      "attempts": 573,
       "successes": 481,
       "recent": [
         0,
-        0,
         1,
         1,
         1,
@@ -103,15 +102,16 @@
         1,
         1,
         1,
+        0,
         0,
         0
       ],
-      "last_failure_at": "2027-01-01T13:51:16.005Z",
-      "success_rate": 0.841,
+      "last_failure_at": "2027-01-01T20:59:39.596Z",
+      "success_rate": 0.839,
       "last_success_at": "2026-12-31T20:40:45.024Z"
     },
     "llm:google_news_llm_v1": {
-      "attempts": 66,
+      "attempts": 67,
       "successes": 13,
       "recent": [
         0,
@@ -146,8 +146,8 @@
         0
       ],
       "last_success_at": "2026-06-03T22:37:10.313Z",
-      "success_rate": 0.197,
-      "last_failure_at": "2027-01-01T13:54:59.945Z"
+      "success_rate": 0.194,
+      "last_failure_at": "2027-01-01T20:59:53.168Z"
     }
   },
   "air_pax": {
@@ -986,10 +986,9 @@
       "success_rate": 0
     },
     "html_render:playwright_render_v1": {
-      "attempts": 607,
-      "successes": 587,
+      "attempts": 608,
+      "successes": 588,
       "recent": [
-        0,
         1,
         1,
         1,
@@ -998,6 +997,7 @@
         1,
         0,
         0,
+        1,
         1,
         1,
         1,
@@ -1020,7 +1020,7 @@
         1,
         1
       ],
-      "last_success_at": "2027-01-01T14:00:56.871Z",
+      "last_success_at": "2027-01-01T20:59:38.218Z",
       "success_rate": 0.967,
       "last_failure_at": "2026-12-24T19:58:23.263Z"
     },
@@ -2218,8 +2218,8 @@
   },
   "gsec_curve": {
     "html_scrape:tradingeconomics_v1": {
-      "attempts": 495,
-      "successes": 492,
+      "attempts": 496,
+      "successes": 493,
       "recent": [
         1,
         1,
@@ -2252,7 +2252,7 @@
         1,
         1
       ],
-      "last_success_at": "2026-12-31T20:56:04.103Z",
+      "last_success_at": "2027-01-01T20:59:38.438Z",
       "success_rate": 0.994,
       "last_failure_at": "2026-07-01T16:07:40.481Z"
     },
@@ -2271,8 +2271,8 @@
   },
   "banking_liquidity": {
     "json_api:rbi_mmo_v1": {
-      "attempts": 495,
-      "successes": 492,
+      "attempts": 496,
+      "successes": 493,
       "recent": [
         1,
         1,
@@ -2305,7 +2305,7 @@
         1,
         1
       ],
-      "last_success_at": "2026-12-31T20:56:04.298Z",
+      "last_success_at": "2027-01-01T20:59:38.602Z",
       "success_rate": 0.994,
       "last_failure_at": "2026-07-01T16:07:41.081Z"
     },
@@ -2334,8 +2334,8 @@
   },
   "inr_usd": {
     "html_scrape:te_inr_v1": {
-      "attempts": 495,
-      "successes": 492,
+      "attempts": 496,
+      "successes": 493,
       "recent": [
         1,
         1,
@@ -2368,7 +2368,7 @@
         1,
         1
       ],
-      "last_success_at": "2026-12-31T20:57:32.228Z",
+      "last_success_at": "2027-01-01T20:59:53.236Z",
       "success_rate": 0.994,
       "last_failure_at": "2026-07-01T16:07:42.833Z"
     },
