@@ -3,11 +3,11 @@
     "hormuz_throughput": {
       "last_success_at": "2026-12-21T08:20:48.240Z",
       "last_success_value": 1,
-      "consecutive_failures": 37,
+      "consecutive_failures": 38,
       "status": "red",
-      "last_attempted_at": "2026-12-31T17:07:49.870Z",
-      "last_failure_at": "2026-12-31T17:07:49.870Z",
-      "last_failure_reason": "tiered: all 4 tiers failed · llm:google_news_llm_v1: OLD DATA rejected (as_of 2026-12-24 · 7d > 7d for Daily) | html_scrape:hormuz_multitracker_v1: hormuz_multitracker: 0 of 4 trackers usable · hormuztracker.com: stale (306.7d old) | hormuz"
+      "last_attempted_at": "2027-01-01T07:25:07.798Z",
+      "last_failure_at": "2027-01-01T07:25:07.798Z",
+      "last_failure_reason": "tiered: all 4 tiers failed · llm:google_news_llm_v1: OLD DATA rejected (as_of 2026-12-17 · 15d > 7d for Daily) | html_scrape:hormuz_multitracker_v1: hormuz_multitracker: 0 of 4 trackers usable · hormuztracker.com: stale (307.3d old) | hormu"
     },
     "baltic_dry_index": {
       "last_success_at": "2026-06-11T06:43:56.677Z",
@@ -21,38 +21,38 @@
     "brent_crude": {
       "last_success_at": "2026-12-18T07:36:34.547Z",
       "last_success_value": 83.33,
-      "consecutive_failures": 49,
+      "consecutive_failures": 50,
       "status": "red",
-      "last_attempted_at": "2026-12-31T17:07:50.777Z",
-      "last_failure_at": "2026-12-31T17:07:50.777Z",
+      "last_attempted_at": "2027-01-01T07:25:08.394Z",
+      "last_failure_at": "2027-01-01T07:25:08.394Z",
       "last_failure_reason": "tiered: all 1 tiers failed · json_api:hormuz_watch_v1: Hormuz Watch /api/stooq HTTP 502"
     },
     "gold_usd": {
-      "last_success_at": "2026-12-31T17:07:50.860Z",
-      "last_success_value": 3577.29,
+      "last_success_at": "2027-01-01T07:25:08.509Z",
+      "last_success_value": 3578.5,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-31T17:07:50.860Z",
+      "last_attempted_at": "2027-01-01T07:25:08.509Z",
       "last_failure_at": "2026-10-08T10:52:07.321Z",
       "last_failure_reason": "tiered: all 3 tiers failed · json_api:public_gold_v1: https://tradingeconomics.com/commodity/gold: pattern not matched (selector tuning needed) | json_api:dbnomics_v1: No dbnomics config for gold_usd | llm:google_news_llm_v1: No google_news"
     },
     "dxy": {
-      "last_success_at": "2026-12-31T17:07:50.890Z",
-      "last_success_value": 107.345,
+      "last_success_at": "2027-01-01T07:25:08.606Z",
+      "last_success_value": 107.445,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-31T17:07:50.890Z",
+      "last_attempted_at": "2027-01-01T07:25:08.606Z",
       "last_failure_at": "2026-06-06T05:49:41.178Z",
       "last_failure_reason": "tiered: all 2 tiers failed · json_api:public_dxy_v1: https://tradingeconomics.com/united-states/currency → 405 | json_api:dbnomics_v1: No dbnomics config for dxy"
     },
     "power_demand": {
-      "last_failure_at": "2026-12-22T08:21:40.213Z",
-      "last_failure_reason": "tiered: all 2 tiers failed · rss:google_news_rss_v1: in cooldown | json_api:gridindia_v1: in cooldown",
-      "consecutive_failures": 0,
-      "status": "green",
+      "last_failure_at": "2027-01-01T07:25:10.561Z",
+      "last_failure_reason": "tiered: all 2 tiers failed · rss:google_news_rss_v1: OLD DATA rejected (as_of 2026-12-21 · 11d > 7d for Live) | json_api:gridindia_v1: fetch failed",
+      "consecutive_failures": 1,
+      "status": "amber",
       "last_success_at": "2026-12-31T17:07:51.403Z",
       "last_success_value": 269,
-      "last_attempted_at": "2026-12-31T17:07:51.403Z"
+      "last_attempted_at": "2027-01-01T07:25:10.561Z"
     },
     "fii_equity_daily": {
       "last_success_at": "2026-12-31T19:55:26.435Z",
@@ -220,11 +220,11 @@
       "last_attempted_at": "2026-06-11T11:58:11.498Z"
     },
     "india_crude_basket": {
-      "last_success_at": "2026-12-31T17:10:30.788Z",
+      "last_success_at": "2027-01-01T07:27:54.886Z",
       "last_success_value": 91.7,
       "consecutive_failures": 0,
       "status": "green",
-      "last_attempted_at": "2026-12-31T17:10:30.788Z"
+      "last_attempted_at": "2027-01-01T07:27:54.886Z"
     },
     "gst_gross": {
       "last_failure_at": "2026-05-11T05:00:21.341Z",
@@ -466,13 +466,13 @@
       "last_attempted_at": "2026-12-31T20:56:03.924Z"
     },
     "vlcc_tanker_rates": {
-      "last_failure_at": "2026-12-31T17:07:50.278Z",
+      "last_failure_at": "2027-01-01T07:25:08.146Z",
       "last_failure_reason": "tiered: all 1 tiers failed · llm:google_news_llm_v1: google_news_llm: 11 items, none passed filters",
-      "consecutive_failures": 615,
+      "consecutive_failures": 616,
       "status": "red",
       "last_success_at": "2026-07-17T04:58:25.551Z",
       "last_success_value": 1939,
-      "last_attempted_at": "2026-12-31T17:07:50.278Z"
+      "last_attempted_at": "2027-01-01T07:25:08.146Z"
     },
     "fx_reserves": {
       "last_failure_at": "2026-05-14T11:31:00.916Z",
@@ -511,22 +511,22 @@
       "last_success_value": 0.79
     },
     "baltic_dirty_tanker": {
-      "last_attempted_at": "2026-12-31T17:07:49.922Z",
+      "last_attempted_at": "2027-01-01T07:25:07.844Z",
       "last_success_at": "2026-08-20T09:43:04.410Z",
       "last_success_value": 2631,
-      "consecutive_failures": 480,
+      "consecutive_failures": 481,
       "status": "red",
-      "last_failure_at": "2026-12-31T17:07:49.922Z",
+      "last_failure_at": "2027-01-01T07:25:07.844Z",
       "last_failure_reason": "tiered: all 2 tiers failed · json_api:hormuz_bdti_v1: BDTI marked stale by source (ageDays 143) | llm:google_news_llm_v1: No google_news_llm config for baltic_dirty_tanker"
     },
     "gift_nifty": {
-      "last_attempted_at": "2026-12-31T17:08:22.869Z",
+      "last_attempted_at": "2027-01-01T07:25:46.702Z",
       "last_success_at": "2026-12-31T17:08:22.869Z",
       "last_success_value": 25218,
-      "consecutive_failures": 0,
-      "status": "green",
-      "last_failure_at": "2026-12-31T08:51:53.344Z",
-      "last_failure_reason": "tiered: all 2 tiers failed · llm:google_news_llm_v1: in cooldown | html_render:web_llm_v1: in cooldown"
+      "consecutive_failures": 1,
+      "status": "amber",
+      "last_failure_at": "2027-01-01T07:25:46.702Z",
+      "last_failure_reason": "tiered: all 2 tiers failed · llm:google_news_llm_v1: gift_nifty: 4 candidates, none yielded value · https://news.google.com/rss/articles/CBMi9gFBVV95cUxQ | html_render:web_llm_v1: web_llm_v1: all 2 sources failed · https://www.moneycontrol."
     },
     "net_sip_inflows": {
       "last_attempted_at": "2026-12-31T17:15:10.376Z",
@@ -573,10 +573,10 @@
     }
   },
   "summary": {
-    "green": 49,
-    "amber": 2,
+    "green": 47,
+    "amber": 4,
     "red": 16,
     "total": 67
   },
-  "generated_at": "2026-12-31T20:57:32.311Z"
+  "generated_at": "2027-01-01T07:27:54.886Z"
 }
