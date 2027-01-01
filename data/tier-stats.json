@@ -1422,7 +1422,7 @@
   },
   "fx_reserves": {
     "json_api:rbi_wss_v1": {
-      "attempts": 242,
+      "attempts": 243,
       "successes": 242,
       "recent": [
         1,
@@ -1454,15 +1454,25 @@
         1,
         1,
         1,
-        1
+        0
       ],
       "last_success_at": "2026-12-31T17:12:21.204Z",
+      "success_rate": 0.996,
+      "last_failure_at": "2027-01-01T16:29:09.176Z"
+    },
+    "llm:google_news_llm_v1": {
+      "attempts": 1,
+      "successes": 1,
+      "recent": [
+        1
+      ],
+      "last_success_at": "2027-01-01T16:31:48.622Z",
       "success_rate": 1
     }
   },
   "drewry_wci": {
     "html_scrape:drewry_v1": {
-      "attempts": 185,
+      "attempts": 186,
       "successes": 172,
       "recent": [
         1,
@@ -1477,7 +1487,6 @@
         1,
         1,
         1,
-        1,
         0,
         1,
         1,
@@ -1494,14 +1503,15 @@
         1,
         0,
         1,
-        1
+        1,
+        0
       ],
       "last_success_at": "2026-12-31T17:12:22.326Z",
-      "success_rate": 0.93,
-      "last_failure_at": "2026-12-28T20:05:08.794Z"
+      "success_rate": 0.925,
+      "last_failure_at": "2027-01-01T16:31:49.159Z"
     },
     "llm:google_news_llm_v1": {
-      "attempts": 77,
+      "attempts": 78,
       "successes": 61,
       "recent": [
         1,
@@ -1512,7 +1522,6 @@
         1,
         1,
         1,
-        1,
         0,
         1,
         1,
@@ -1533,20 +1542,20 @@
         0,
         0,
         1,
+        0,
         0
       ],
       "last_success_at": "2026-12-19T15:07:38.034Z",
-      "success_rate": 0.792,
-      "last_failure_at": "2026-12-28T20:07:24.312Z"
+      "success_rate": 0.782,
+      "last_failure_at": "2027-01-01T16:31:57.663Z"
     }
   },
   "reservoir_levels": {
     "llm:google_news_llm_v1": {
-      "attempts": 198,
+      "attempts": 199,
       "successes": 44,
       "recent": [
         0,
-        0,
         1,
         0,
         1,
@@ -1560,6 +1569,7 @@
         0,
         1,
         1,
+        0,
         0,
         0,
         0,
@@ -1577,8 +1587,8 @@
         0
       ],
       "last_success_at": "2026-12-13T01:10:18.066Z",
-      "success_rate": 0.222,
-      "last_failure_at": "2026-12-31T17:12:38.012Z"
+      "success_rate": 0.221,
+      "last_failure_at": "2027-01-01T16:32:12.813Z"
     }
   },
   "fii_equity_daily": {
